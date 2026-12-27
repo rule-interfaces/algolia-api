@@ -1,0 +1,41 @@
+{
+  "namespace": "Algolia.Analytics",
+  "module": "Algolia Analytics",
+  "also": [
+    "Tests/Fixtures/abtesting-v3.yml",
+    "Tests/Fixtures/abtesting.yml"
+  ],
+  "renames": {
+    "Tests/Fixtures/abtesting-v3.yml": {
+      "direction": "DirectionV3"
+    },
+    "Tests/Fixtures/abtesting.yml": {
+      "currencies": "CurrenciesV2",
+      "trafficPercentage": "TrafficPercentageV2",
+      "variant": "VariantV2",
+      "EffectMetric": "EffectMetricV2",
+      "ABTestConfiguration": "ABTestConfigurationV2",
+      "ABTest": "ABTestV2",
+      "variants": "VariantsV2",
+      "MinimumDetectableEffect": "MinimumDetectableEffectV2",
+      "ABTests": "ABTestsV2",
+      "abTestsVariant": "AbTestsVariantV2",
+      "abTestsVariantSearchParams": "AbTestsVariantSearchParamsV2",
+      "AddABTestsVariant": "AddABTestsVariantV2"
+    }
+  },
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    }
+  },
+  "steps": {
+    "/2": "v2",
+    "/3": "v3"
+  },
+  "operations": {
+    "GET /3/abtests": "list",
+    "GET /2/abtests": "list"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "namespace": "Algolia.Ingestion",
+  "module": "Algolia Ingestion",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null,
+      "/chunkedPush": null
+    }
+  },
+  "steps": {
+    "/1": "v1",
+    "/1/push/{indexName}": "index",
+    "/1/authentications/{authenticationID}": "authentication",
+    "/1/destinations/{destinationID}": "destination",
+    "/1/sources/{sourceID}": "source",
+    "/2": "v2",
+    "/2/tasks/{taskID}": "task",
+    "/1/tasks/{taskID}": "task",
+    "/1/transformations/{transformationID}": "transformation",
+    "/1/runs/{runID}": "run",
+    "/1/runs/{runID}/events/{eventID}": "event"
+  },
+  "operations": {
+    "GET /1/authentications": "list",
+    "GET /1/destinations": "list",
+    "GET /1/sources": "list",
+    "GET /2/tasks": "list",
+    "GET /1/tasks": "list",
+    "GET /1/transformations": "list",
+    "GET /1/runs": "list",
+    "GET /1/runs/{runID}/events": "list",
+    "POST /1/push/{indexName}": "create"
+  }
+}

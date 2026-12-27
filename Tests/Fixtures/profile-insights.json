@@ -1,0 +1,13 @@
+{
+  "namespace": "Algolia.Insights",
+  "module": "Algolia Insights",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    }
+  },
+  "steps": {
+    "/1": "v1"
+  }
+}

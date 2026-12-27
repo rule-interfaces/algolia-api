@@ -1,0 +1,1015 @@
+{
+  "calls": {
+    "DELETE /1/agents/{agentId}": "v1.agent(_:).delete",
+    "DELETE /1/agents/{agentId}/allowed-domains/bulk": "v1.agent(_:).allowedDomains.bulk.delete",
+    "DELETE /1/agents/{agentId}/allowed-domains/{domainId}": "v1.agent(_:).domain(_:).delete",
+    "DELETE /1/agents/{agentId}/cache": "v1.agent(_:).cache.delete",
+    "DELETE /1/agents/{agentId}/conversations": "v1.agent(_:).conversations.delete",
+    "DELETE /1/agents/{agentId}/conversations/{conversationId}": "v1.agent(_:).conversation(_:).delete",
+    "DELETE /1/providers/{providerId}": "v1.provider(_:).delete",
+    "DELETE /1/secret-keys/{secretKeyId}": "v1.secretKey(_:).delete",
+    "DELETE /1/user-data/{userToken}": "v1.userToken(_:).delete",
+    "GET /1/agents": "v1.agents.list",
+    "GET /1/agents/{agentId}": "v1.agent(_:).get",
+    "GET /1/agents/{agentId}/allowed-domains": "v1.agent(_:).allowedDomains.list",
+    "GET /1/agents/{agentId}/allowed-domains/{domainId}": "v1.agent(_:).domain(_:).get",
+    "GET /1/agents/{agentId}/conversations": "v1.agent(_:).conversations.list",
+    "GET /1/agents/{agentId}/conversations/export": "v1.agent(_:).conversations.export.list",
+    "GET /1/agents/{agentId}/conversations/{conversationId}": "v1.agent(_:).conversation(_:).get",
+    "GET /1/configuration": "v1.configuration.get",
+    "GET /1/configuration/conversation-usage": "v1.configuration.conversationUsage.get",
+    "GET /1/providers": "v1.providers.list",
+    "GET /1/providers/models": "v1.providers.models.get",
+    "GET /1/providers/{providerId}": "v1.provider(_:).get",
+    "GET /1/providers/{providerId}/models": "v1.provider(_:).models.list",
+    "GET /1/secret-keys": "v1.secretKeys.list",
+    "GET /1/secret-keys/{secretKeyId}": "v1.secretKey(_:).get",
+    "GET /1/user-data/{userToken}": "v1.userToken(_:).get",
+    "PATCH /1/agents/{agentId}": "v1.agent(_:).update",
+    "PATCH /1/configuration": "v1.configuration.update",
+    "PATCH /1/feedback": "v1.feedback.update",
+    "PATCH /1/providers/{providerId}": "v1.provider(_:).update",
+    "PATCH /1/secret-keys/{secretKeyId}": "v1.secretKey(_:).update",
+    "POST /1/agents": "v1.agents.create",
+    "POST /1/agents/{agentId}/allowed-domains": "v1.agent(_:).allowedDomains.create",
+    "POST /1/agents/{agentId}/allowed-domains/bulk": "v1.agent(_:).allowedDomains.bulk.create",
+    "POST /1/agents/{agentId}/completions": "v1.agent(_:).completions",
+    "POST /1/agents/{agentId}/completions (stream)": "v1.agent(_:).completionsStream",
+    "POST /1/agents/{agentId}/publish": "v1.agent(_:).publish",
+    "POST /1/agents/{agentId}/tasks": "v1.agent(_:).tasks",
+    "POST /1/agents/{agentId}/unpublish": "v1.agent(_:).unpublish",
+    "POST /1/feedback": "v1.feedback.create",
+    "POST /1/providers": "v1.providers.create",
+    "POST /1/secret-keys": "v1.secretKeys.create",
+    "POST /1/unstable/context/compact": "v1.unstable.context.compact.create",
+    "POST /1/unstable/context/trim": "v1.unstable.context.trim.create"
+  },
+  "cases": {
+    "Algolia.Agent.Studio.API.V1.Agents.Request.CompletionsQuery.CompatibilityMode": {
+      "ag-ui": "agUi",
+      "ai-sdk-4": "aiSdk4",
+      "ai-sdk-5": "aiSdk5"
+    },
+    "Algolia.Agent.Studio.API.V1.Providers.Request.Create.ProviderName": {
+      "algolia_managed_llm": "algoliaManagedLlm",
+      "anthropic": "anthropic",
+      "azure_openai": "azureOpenai",
+      "deepseek": "deepseek",
+      "google_genai": "googleGenai",
+      "google_vertexai": "googleVertexai",
+      "mistralai": "mistralai",
+      "openai": "openai",
+      "openai_compatible": "openaiCompatible",
+      "xai": "xai"
+    },
+    "Algolia.Agent.Studio.AgentCompletionRequestUnion": {
+      "AgentCompletionRequest": "agentCompletionRequest",
+      "AguiCompletionRequest": "aguiCompletionRequest"
+    },
+    "Algolia.Agent.Studio.AgentWithVersionResponse.Status": {
+      "draft": "draft",
+      "published": "published"
+    },
+    "Algolia.Agent.Studio.AguiResume.Status": {
+      "cancelled": "cancelled",
+      "resolved": "resolved"
+    },
+    "Algolia.Agent.Studio.AlgoliaCompareProductsToolConfig.Name": {
+      "algolia_compare_products": "algoliaCompareProducts"
+    },
+    "Algolia.Agent.Studio.AlgoliaCompareProductsToolConfig.TypeValue": {
+      "algolia_compare_products": "algoliaCompareProducts"
+    },
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsCompatToolConfig.Name": {
+      "algolia_display_results": "algoliaDisplayResults"
+    },
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsCompatToolConfig.TypeValue": {
+      "algolia_display_results": "algoliaDisplayResults"
+    },
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsToolConfig.Name": {
+      "algolia_grouped_results": "algoliaGroupedResults"
+    },
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsToolConfig.TypeValue": {
+      "algolia_grouped_results": "algoliaGroupedResults"
+    },
+    "Algolia.Agent.Studio.AlgoliaRecommendToolConfig.TypeValue": {
+      "algolia_recommend": "algoliaRecommend"
+    },
+    "Algolia.Agent.Studio.AlgoliaSearchToolConfig.Mode": {
+      "dynamic": "dynamic",
+      "static": "static"
+    },
+    "Algolia.Agent.Studio.AlgoliaSearchToolConfig.TypeValue": {
+      "algolia_search_index": "algoliaSearchIndex"
+    },
+    "Algolia.Agent.Studio.AroundPrecisionUnion": {
+      "integer": "integer",
+      "object[]": "list"
+    },
+    "Algolia.Agent.Studio.AroundRadiusUnion": {
+      "integer": "integer",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.AssistantMessageAGUI.Role": {
+      "assistant": "assistant"
+    },
+    "Algolia.Agent.Studio.AssistantMessageV4.Role": {
+      "assistant": "assistant"
+    },
+    "Algolia.Agent.Studio.AssistantMessageV5.Role": {
+      "assistant": "assistant"
+    },
+    "Algolia.Agent.Studio.AssistantPartV4": {
+      "ReasoningPartV4": "reasoningPartV4",
+      "StepStartPartV4": "stepStartPartV4",
+      "TextPartV4": "textPartV4",
+      "ToolInvocationPartV4": "toolInvocationPartV4"
+    },
+    "Algolia.Agent.Studio.AssistantPartV5": {
+      "DataGuardrailViolationPartV5": "dataGuardrailViolationPartV5",
+      "DataPartV5": "dataPartV5",
+      "ReasoningPartV5": "reasoningPartV5",
+      "StepStartPartV5": "stepStartPartV5",
+      "TextPartV5": "textPartV5",
+      "ToolPartV5": "toolPartV5"
+    },
+    "Algolia.Agent.Studio.AzureOpenAIProviderCreateInput.ApiMode": {
+      "dated": "dated",
+      "v1": "v1"
+    },
+    "Algolia.Agent.Studio.AzureOpenAIProviderInput.ApiMode": {
+      "dated": "dated",
+      "v1": "v1"
+    },
+    "Algolia.Agent.Studio.ClientSideToolConfig.TypeValue": {
+      "client_side": "clientSide"
+    },
+    "Algolia.Agent.Studio.ClientToolsArgsSchema.TypeValue": {
+      "object": "object"
+    },
+    "Algolia.Agent.Studio.DataGuardrailViolationPartV5.TypeValue": {
+      "data-guardrail-violation": "dataGuardrailViolation"
+    },
+    "Algolia.Agent.Studio.DistinctUnion": {
+      "boolean": "flag",
+      "integer": "integer"
+    },
+    "Algolia.Agent.Studio.FacetFiltersUnion": {
+      "FacetFiltersUnion[]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.FacetFiltersUnionSearchParametersOverrides": {
+      "ItemsUnion[]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.FacetsParam.Exposed": {
+      "false": "false"
+    },
+    "Algolia.Agent.Studio.FacetsUnion": {
+      "Facets": "facets",
+      "string[]": "list"
+    },
+    "Algolia.Agent.Studio.GoogleServiceAccountKey.TypeValue": {
+      "service_account": "serviceAccount"
+    },
+    "Algolia.Agent.Studio.GuardrailOutcome.GuardrailType": {
+      "input": "input",
+      "output": "output"
+    },
+    "Algolia.Agent.Studio.IgnorePluralsUnion": {
+      "SupportedLanguage[]": "list",
+      "boolean": "flag"
+    },
+    "Algolia.Agent.Studio.IgnorePluralsUnion.List": {
+      "af": "af",
+      "ar": "ar",
+      "az": "az",
+      "bg": "bg",
+      "bn": "bn",
+      "ca": "ca",
+      "cs": "cs",
+      "cy": "cy",
+      "da": "da",
+      "de": "de",
+      "el": "el",
+      "en": "en",
+      "eo": "eo",
+      "es": "es",
+      "et": "et",
+      "eu": "eu",
+      "fa": "fa",
+      "fi": "fi",
+      "fo": "fo",
+      "fr": "fr",
+      "ga": "ga",
+      "gl": "gl",
+      "he": "he",
+      "hi": "hi",
+      "hu": "hu",
+      "hy": "hy",
+      "id": "id",
+      "is": "is",
+      "it": "it",
+      "ja": "ja",
+      "ka": "ka",
+      "kk": "kk",
+      "ko": "ko",
+      "ku": "ku",
+      "ky": "ky",
+      "lt": "lt",
+      "lv": "lv",
+      "mi": "mi",
+      "mn": "mn",
+      "mr": "mr",
+      "ms": "ms",
+      "mt": "mt",
+      "nb": "nb",
+      "nl": "nl",
+      "no": "no",
+      "ns": "ns",
+      "pl": "pl",
+      "ps": "ps",
+      "pt": "pt",
+      "pt-br": "ptBr",
+      "qu": "qu",
+      "ro": "ro",
+      "ru": "ru",
+      "sk": "sk",
+      "sq": "sq",
+      "sv": "sv",
+      "sw": "sw",
+      "ta": "ta",
+      "te": "te",
+      "th": "th",
+      "tl": "tl",
+      "tn": "tn",
+      "tr": "tr",
+      "tt": "tt",
+      "uk": "uk",
+      "ur": "ur",
+      "uz": "uz",
+      "zh": "zh"
+    },
+    "Algolia.Agent.Studio.InputUnion": {
+      "AlgoliaManagedLLMCreateInput": "algoliaManagedLlmCreateInput",
+      "AnthropicProviderInput": "anthropicProviderInput",
+      "AzureOpenAIProviderCreateInput": "azureOpenAiProviderCreateInput",
+      "AzureOpenAIProviderInput": "azureOpenAiProviderInput",
+      "BaseProviderInput": "baseProviderInput",
+      "MistralProviderInput": "mistralProviderInput",
+      "OpenAICompatibleProviderInput": "openAiCompatibleProviderInput",
+      "OpenAIProviderInput": "openAiProviderInput",
+      "VertexAIProviderInput": "vertexAiProviderInput",
+      "XAIProviderInput": "xaiProviderInput"
+    },
+    "Algolia.Agent.Studio.InputUnionProviderAuthenticationResponse": {
+      "AnthropicProviderInput": "anthropicProviderInput",
+      "AzureOpenAIProviderInput": "azureOpenAiProviderInput",
+      "BaseProviderInput": "baseProviderInput",
+      "ManagedProviderResponseInput": "managedProviderResponseInput",
+      "MistralProviderInput": "mistralProviderInput",
+      "OpenAICompatibleProviderInput": "openAiCompatibleProviderInput",
+      "OpenAIProviderInput": "openAiProviderInput",
+      "VertexAIProviderInput": "vertexAiProviderInput",
+      "XAIProviderInput": "xaiProviderInput"
+    },
+    "Algolia.Agent.Studio.InsideBoundingBoxUnion": {
+      "number[][]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.InsidePolygonUnion": {
+      "number[][]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.ItemsUnion": {
+      "AlgoliaCompareProductsToolConfig": "algoliaCompareProductsToolConfig",
+      "AlgoliaGroupedResultsCompatToolConfig": "algoliaGroupedResultsCompatToolConfig",
+      "AlgoliaGroupedResultsToolConfig": "algoliaGroupedResultsToolConfig",
+      "AlgoliaRecommendToolConfig": "algoliaRecommendToolConfig",
+      "AlgoliaSearchToolConfig": "algoliaSearchToolConfig",
+      "ClientSideToolConfig": "clientSideToolConfig",
+      "McpServerToolConfig": "mcpServerToolConfig",
+      "UnknownToolConfig": "unknownToolConfig"
+    },
+    "Algolia.Agent.Studio.ItemsUnionAguiCompletionRequest": {
+      "AssistantMessageAGUI": "assistantMessageAgui",
+      "ReasoningMessageAGUI": "reasoningMessageAgui",
+      "ToolMessageAGUI": "toolMessageAgui",
+      "UserMessageAGUI": "userMessageAgui"
+    },
+    "Algolia.Agent.Studio.McpServerToolConfig.Transport": {
+      "streamable_http": "streamableHttp"
+    },
+    "Algolia.Agent.Studio.McpServerToolConfig.TypeValue": {
+      "mcp_tools": "mcpTools"
+    },
+    "Algolia.Agent.Studio.MemoryRecord.MemoryType": {
+      "episodic": "episodic",
+      "semantic": "semantic"
+    },
+    "Algolia.Agent.Studio.MessagePart": {
+      "ReasoningPart": "reasoningPart",
+      "StartPart": "startPart",
+      "StartStepPart": "startStepPart",
+      "TextPart": "textPart",
+      "ToolApprovalRequestPart": "toolApprovalRequestPart",
+      "ToolCallPart": "toolCallPart",
+      "ToolResultPart": "toolResultPart"
+    },
+    "Algolia.Agent.Studio.MessagePartAssistantMessageAGUI": {
+      "ReasoningPartAGUI": "reasoningPartAgui",
+      "TextPartAGUI": "textPartAgui",
+      "ToolCallPartAGUI": "toolCallPartAgui",
+      "ToolCallResultPartAGUI": "toolCallResultPartAgui"
+    },
+    "Algolia.Agent.Studio.MessageResponse.Role": {
+      "assistant": "assistant",
+      "user": "user"
+    },
+    "Algolia.Agent.Studio.MessageV4": {
+      "AssistantMessageV4": "assistantMessageV4",
+      "UserMessageV4": "userMessageV4"
+    },
+    "Algolia.Agent.Studio.MessageV5": {
+      "AssistantMessageV5": "assistantMessageV5",
+      "UserMessageV5": "userMessageV5"
+    },
+    "Algolia.Agent.Studio.MessagesUnion": {
+      "MessageV4[]": "messageV4List",
+      "MessageV5[]": "messageV5List"
+    },
+    "Algolia.Agent.Studio.NumericFiltersUnion": {
+      "NumericFiltersUnion[]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.OptionalFiltersUnion": {
+      "OptionalFiltersUnion[]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.OptionalWordsUnion": {
+      "string": "text",
+      "string[]": "list"
+    },
+    "Algolia.Agent.Studio.ProviderInput": {
+      "AnthropicProviderInput": "anthropicProviderInput",
+      "AzureOpenAIProviderInput": "azureOpenAiProviderInput",
+      "BaseProviderInput": "baseProviderInput",
+      "MistralProviderInput": "mistralProviderInput",
+      "OpenAICompatibleProviderInput": "openAiCompatibleProviderInput",
+      "OpenAIProviderInput": "openAiProviderInput",
+      "VertexAIProviderInput": "vertexAiProviderInput",
+      "XAIProviderInput": "xaiProviderInput"
+    },
+    "Algolia.Agent.Studio.ReRankingApplyFilterUnion": {
+      "object[]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.ReasoningMessageAGUI.Role": {
+      "reasoning": "reasoning"
+    },
+    "Algolia.Agent.Studio.ReasoningPart.TypeValue": {
+      "reasoning": "reasoning"
+    },
+    "Algolia.Agent.Studio.ReasoningPartAGUI.TypeValue": {
+      "thinking": "thinking"
+    },
+    "Algolia.Agent.Studio.ReasoningPartV4.TypeValue": {
+      "reasoning": "reasoning"
+    },
+    "Algolia.Agent.Studio.ReasoningPartV5.TypeValue": {
+      "reasoning": "reasoning"
+    },
+    "Algolia.Agent.Studio.RemoveStopWordsUnion": {
+      "SupportedLanguage[]": "list",
+      "boolean": "flag"
+    },
+    "Algolia.Agent.Studio.RemoveStopWordsUnion.List": {
+      "af": "af",
+      "ar": "ar",
+      "az": "az",
+      "bg": "bg",
+      "bn": "bn",
+      "ca": "ca",
+      "cs": "cs",
+      "cy": "cy",
+      "da": "da",
+      "de": "de",
+      "el": "el",
+      "en": "en",
+      "eo": "eo",
+      "es": "es",
+      "et": "et",
+      "eu": "eu",
+      "fa": "fa",
+      "fi": "fi",
+      "fo": "fo",
+      "fr": "fr",
+      "ga": "ga",
+      "gl": "gl",
+      "he": "he",
+      "hi": "hi",
+      "hu": "hu",
+      "hy": "hy",
+      "id": "id",
+      "is": "is",
+      "it": "it",
+      "ja": "ja",
+      "ka": "ka",
+      "kk": "kk",
+      "ko": "ko",
+      "ku": "ku",
+      "ky": "ky",
+      "lt": "lt",
+      "lv": "lv",
+      "mi": "mi",
+      "mn": "mn",
+      "mr": "mr",
+      "ms": "ms",
+      "mt": "mt",
+      "nb": "nb",
+      "nl": "nl",
+      "no": "no",
+      "ns": "ns",
+      "pl": "pl",
+      "ps": "ps",
+      "pt": "pt",
+      "pt-br": "ptBr",
+      "qu": "qu",
+      "ro": "ro",
+      "ru": "ru",
+      "sk": "sk",
+      "sq": "sq",
+      "sv": "sv",
+      "sw": "sw",
+      "ta": "ta",
+      "te": "te",
+      "th": "th",
+      "tl": "tl",
+      "tn": "tn",
+      "tr": "tr",
+      "tt": "tt",
+      "uk": "uk",
+      "ur": "ur",
+      "uz": "uz",
+      "zh": "zh"
+    },
+    "Algolia.Agent.Studio.SearchParameters.AdvancedSyntaxFeatures": {
+      "exactPhrase": "exactPhrase",
+      "excludeWords": "excludeWords"
+    },
+    "Algolia.Agent.Studio.SearchParameters.AlternativesAsExact": {
+      "ignoreConjugations": "ignoreConjugations",
+      "ignorePlurals": "ignorePlurals",
+      "multiWordsSynonym": "multiWordsSynonym",
+      "singleWordSynonym": "singleWordSynonym"
+    },
+    "Algolia.Agent.Studio.SearchParameters.ExactOnSingleWordQuery": {
+      "attribute": "attribute",
+      "none": "none",
+      "word": "word"
+    },
+    "Algolia.Agent.Studio.SearchParameters.NaturalLanguages": {
+      "af": "af",
+      "ar": "ar",
+      "az": "az",
+      "bg": "bg",
+      "bn": "bn",
+      "ca": "ca",
+      "cs": "cs",
+      "cy": "cy",
+      "da": "da",
+      "de": "de",
+      "el": "el",
+      "en": "en",
+      "eo": "eo",
+      "es": "es",
+      "et": "et",
+      "eu": "eu",
+      "fa": "fa",
+      "fi": "fi",
+      "fo": "fo",
+      "fr": "fr",
+      "ga": "ga",
+      "gl": "gl",
+      "he": "he",
+      "hi": "hi",
+      "hu": "hu",
+      "hy": "hy",
+      "id": "id",
+      "is": "is",
+      "it": "it",
+      "ja": "ja",
+      "ka": "ka",
+      "kk": "kk",
+      "ko": "ko",
+      "ku": "ku",
+      "ky": "ky",
+      "lt": "lt",
+      "lv": "lv",
+      "mi": "mi",
+      "mn": "mn",
+      "mr": "mr",
+      "ms": "ms",
+      "mt": "mt",
+      "nb": "nb",
+      "nl": "nl",
+      "no": "no",
+      "ns": "ns",
+      "pl": "pl",
+      "ps": "ps",
+      "pt": "pt",
+      "pt-br": "ptBr",
+      "qu": "qu",
+      "ro": "ro",
+      "ru": "ru",
+      "sk": "sk",
+      "sq": "sq",
+      "sv": "sv",
+      "sw": "sw",
+      "ta": "ta",
+      "te": "te",
+      "th": "th",
+      "tl": "tl",
+      "tn": "tn",
+      "tr": "tr",
+      "tt": "tt",
+      "uk": "uk",
+      "ur": "ur",
+      "uz": "uz",
+      "zh": "zh"
+    },
+    "Algolia.Agent.Studio.SearchParameters.QueryLanguages": {
+      "af": "af",
+      "ar": "ar",
+      "az": "az",
+      "bg": "bg",
+      "bn": "bn",
+      "ca": "ca",
+      "cs": "cs",
+      "cy": "cy",
+      "da": "da",
+      "de": "de",
+      "el": "el",
+      "en": "en",
+      "eo": "eo",
+      "es": "es",
+      "et": "et",
+      "eu": "eu",
+      "fa": "fa",
+      "fi": "fi",
+      "fo": "fo",
+      "fr": "fr",
+      "ga": "ga",
+      "gl": "gl",
+      "he": "he",
+      "hi": "hi",
+      "hu": "hu",
+      "hy": "hy",
+      "id": "id",
+      "is": "is",
+      "it": "it",
+      "ja": "ja",
+      "ka": "ka",
+      "kk": "kk",
+      "ko": "ko",
+      "ku": "ku",
+      "ky": "ky",
+      "lt": "lt",
+      "lv": "lv",
+      "mi": "mi",
+      "mn": "mn",
+      "mr": "mr",
+      "ms": "ms",
+      "mt": "mt",
+      "nb": "nb",
+      "nl": "nl",
+      "no": "no",
+      "ns": "ns",
+      "pl": "pl",
+      "ps": "ps",
+      "pt": "pt",
+      "pt-br": "ptBr",
+      "qu": "qu",
+      "ro": "ro",
+      "ru": "ru",
+      "sk": "sk",
+      "sq": "sq",
+      "sv": "sv",
+      "sw": "sw",
+      "ta": "ta",
+      "te": "te",
+      "th": "th",
+      "tl": "tl",
+      "tn": "tn",
+      "tr": "tr",
+      "tt": "tt",
+      "uk": "uk",
+      "ur": "ur",
+      "uz": "uz",
+      "zh": "zh"
+    },
+    "Algolia.Agent.Studio.SearchParameters.QueryType": {
+      "prefixAll": "prefixAll",
+      "prefixLast": "prefixLast",
+      "prefixNone": "prefixNone"
+    },
+    "Algolia.Agent.Studio.SearchParameters.RemoveWordsIfNoResults": {
+      "allOptional": "allOptional",
+      "firstWords": "firstWords",
+      "lastWords": "lastWords",
+      "none": "none"
+    },
+    "Algolia.Agent.Studio.StartPart.TypeValue": {
+      "start": "start"
+    },
+    "Algolia.Agent.Studio.StartStepPart.TypeValue": {
+      "start-step": "startStep"
+    },
+    "Algolia.Agent.Studio.StepStartPartV4.TypeValue": {
+      "step-start": "stepStart"
+    },
+    "Algolia.Agent.Studio.StepStartPartV5.TypeValue": {
+      "step-start": "stepStart"
+    },
+    "Algolia.Agent.Studio.TagFiltersUnion": {
+      "TagFiltersUnion[]": "list",
+      "string": "text"
+    },
+    "Algolia.Agent.Studio.TextPart.TypeValue": {
+      "text": "text"
+    },
+    "Algolia.Agent.Studio.TextPartAGUI.TypeValue": {
+      "text": "text"
+    },
+    "Algolia.Agent.Studio.TextPartV4.TypeValue": {
+      "text": "text"
+    },
+    "Algolia.Agent.Studio.TextPartV5.TypeValue": {
+      "text": "text"
+    },
+    "Algolia.Agent.Studio.ToolApprovalRequestPart.TypeValue": {
+      "tool-approval-request": "toolApprovalRequest"
+    },
+    "Algolia.Agent.Studio.ToolCallAGUI.TypeValue": {
+      "function": "function"
+    },
+    "Algolia.Agent.Studio.ToolCallPart.TypeValue": {
+      "tool-call": "toolCall"
+    },
+    "Algolia.Agent.Studio.ToolCallPartAGUI.TypeValue": {
+      "tool-call": "toolCall"
+    },
+    "Algolia.Agent.Studio.ToolCallResultPartAGUI.TypeValue": {
+      "tool-result": "toolResult"
+    },
+    "Algolia.Agent.Studio.ToolConfigInput": {
+      "AlgoliaCompareProductsToolConfig": "algoliaCompareProductsToolConfig",
+      "AlgoliaRecommendToolConfig": "algoliaRecommendToolConfig",
+      "AlgoliaSearchToolConfig": "algoliaSearchToolConfig",
+      "ClientSideToolConfig": "clientSideToolConfig",
+      "McpServerToolConfig": "mcpServerToolConfig",
+      "UnknownToolConfig": "unknownToolConfig"
+    },
+    "Algolia.Agent.Studio.ToolConfigOrBooleanUnion": {
+      "McpToolConfig": "mcpToolConfig",
+      "boolean": "flag"
+    },
+    "Algolia.Agent.Studio.ToolConfigOutput": {
+      "AlgoliaCompareProductsToolConfig": "algoliaCompareProductsToolConfig",
+      "AlgoliaRecommendToolConfig": "algoliaRecommendToolConfig",
+      "AlgoliaSearchToolConfig": "algoliaSearchToolConfig",
+      "ClientSideToolConfig": "clientSideToolConfig",
+      "McpServerToolConfig": "mcpServerToolConfig",
+      "UnknownToolConfig": "unknownToolConfig"
+    },
+    "Algolia.Agent.Studio.ToolInvocationPartV4.TypeValue": {
+      "tool-invocation": "toolInvocation"
+    },
+    "Algolia.Agent.Studio.ToolMessageAGUI.Role": {
+      "tool": "tool"
+    },
+    "Algolia.Agent.Studio.ToolPartV5.State": {
+      "input-available": "inputAvailable",
+      "input-streaming": "inputStreaming",
+      "output-available": "outputAvailable",
+      "output-error": "outputError"
+    },
+    "Algolia.Agent.Studio.ToolResultOutput.TypeValue": {
+      "content": "content",
+      "error-json": "errorJson",
+      "error-text": "errorText",
+      "json": "json",
+      "text": "text"
+    },
+    "Algolia.Agent.Studio.ToolResultPart.TypeValue": {
+      "tool-result": "toolResult"
+    },
+    "Algolia.Agent.Studio.TypoToleranceUnion": {
+      "TypoToleranceEnum": "choice",
+      "boolean": "flag"
+    },
+    "Algolia.Agent.Studio.TypoToleranceUnion.Choice": {
+      "false": "false",
+      "min": "min",
+      "strict": "strict",
+      "true": "true"
+    },
+    "Algolia.Agent.Studio.UnknownToolConfig.TypeValue": {
+      "unknown": "unknown"
+    },
+    "Algolia.Agent.Studio.UserMessageAGUI.Role": {
+      "user": "user"
+    },
+    "Algolia.Agent.Studio.UserMessageV4.Role": {
+      "user": "user"
+    },
+    "Algolia.Agent.Studio.UserMessageV5.Role": {
+      "user": "user"
+    }
+  },
+  "nested": [
+    "Algolia.Agent.Studio.API.V1.Agents.AllowedDomains.Bulk.Request.Create",
+    "Algolia.Agent.Studio.API.V1.Agents.AllowedDomains.Bulk.Request.Delete",
+    "Algolia.Agent.Studio.API.V1.Agents.AllowedDomains.Request.Create",
+    "Algolia.Agent.Studio.API.V1.Agents.Cache.Request.DeleteQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Export.Request.ListHeaders",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Export.Request.ListHeaders.Values",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Export.Request.ListQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.DeleteAgentIdQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.GetHeaders",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.GetHeaders.Values",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.GetQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.ListHeaders",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.ListHeaders.Values",
+    "Algolia.Agent.Studio.API.V1.Agents.Conversations.Request.ListQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.CompletionsHeaders",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.CompletionsHeaders.Values",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.CompletionsQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.CompletionsQuery.CompatibilityMode",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.Create",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.ListQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.Tasks",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.TasksQuery",
+    "Algolia.Agent.Studio.API.V1.Agents.Request.Update",
+    "Algolia.Agent.Studio.API.V1.Configuration.Request.Update",
+    "Algolia.Agent.Studio.API.V1.Feedback.Request.Create",
+    "Algolia.Agent.Studio.API.V1.Feedback.Request.Update",
+    "Algolia.Agent.Studio.API.V1.Providers.Request.Create",
+    "Algolia.Agent.Studio.API.V1.Providers.Request.Create.ProviderName",
+    "Algolia.Agent.Studio.API.V1.Providers.Request.ListQuery",
+    "Algolia.Agent.Studio.API.V1.Providers.Request.Update",
+    "Algolia.Agent.Studio.API.V1.SecretKeys.Request.Create",
+    "Algolia.Agent.Studio.API.V1.SecretKeys.Request.ListQuery",
+    "Algolia.Agent.Studio.API.V1.SecretKeys.Request.Update",
+    "Algolia.Agent.Studio.API.V1.Unstable.Context.Compact.Request.Create",
+    "Algolia.Agent.Studio.API.V1.Unstable.Context.Trim.Request.Create",
+    "Algolia.Agent.Studio.AgentWithVersionResponse.Status",
+    "Algolia.Agent.Studio.AguiResume.Status",
+    "Algolia.Agent.Studio.AlgoliaCompareProductsToolConfig.Name",
+    "Algolia.Agent.Studio.AlgoliaCompareProductsToolConfig.TypeValue",
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsCompatToolConfig.Name",
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsCompatToolConfig.TypeValue",
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsToolConfig.Name",
+    "Algolia.Agent.Studio.AlgoliaGroupedResultsToolConfig.TypeValue",
+    "Algolia.Agent.Studio.AlgoliaRecommendToolConfig.TypeValue",
+    "Algolia.Agent.Studio.AlgoliaSearchToolConfig.Mode",
+    "Algolia.Agent.Studio.AlgoliaSearchToolConfig.TypeValue",
+    "Algolia.Agent.Studio.AssistantMessageAGUI.Role",
+    "Algolia.Agent.Studio.AssistantMessageV4.Role",
+    "Algolia.Agent.Studio.AssistantMessageV5.Role",
+    "Algolia.Agent.Studio.AzureOpenAIProviderCreateInput.ApiMode",
+    "Algolia.Agent.Studio.AzureOpenAIProviderInput.ApiMode",
+    "Algolia.Agent.Studio.ClientSideToolConfig.TypeValue",
+    "Algolia.Agent.Studio.ClientToolsArgsSchema.TypeValue",
+    "Algolia.Agent.Studio.DataGuardrailViolationPartV5.TypeValue",
+    "Algolia.Agent.Studio.FacetsParam.Exposed",
+    "Algolia.Agent.Studio.GoogleServiceAccountKey.TypeValue",
+    "Algolia.Agent.Studio.GuardrailOutcome.GuardrailType",
+    "Algolia.Agent.Studio.IgnorePluralsUnion.List",
+    "Algolia.Agent.Studio.McpServerToolConfig.Transport",
+    "Algolia.Agent.Studio.McpServerToolConfig.TypeValue",
+    "Algolia.Agent.Studio.MemoryRecord.MemoryType",
+    "Algolia.Agent.Studio.MessageResponse.Role",
+    "Algolia.Agent.Studio.ReasoningMessageAGUI.Role",
+    "Algolia.Agent.Studio.ReasoningPart.TypeValue",
+    "Algolia.Agent.Studio.ReasoningPartAGUI.TypeValue",
+    "Algolia.Agent.Studio.ReasoningPartV4.TypeValue",
+    "Algolia.Agent.Studio.ReasoningPartV5.TypeValue",
+    "Algolia.Agent.Studio.RemoveStopWordsUnion.List",
+    "Algolia.Agent.Studio.SearchParameters.AdvancedSyntaxFeatures",
+    "Algolia.Agent.Studio.SearchParameters.AlternativesAsExact",
+    "Algolia.Agent.Studio.SearchParameters.ExactOnSingleWordQuery",
+    "Algolia.Agent.Studio.SearchParameters.NaturalLanguages",
+    "Algolia.Agent.Studio.SearchParameters.QueryLanguages",
+    "Algolia.Agent.Studio.SearchParameters.QueryType",
+    "Algolia.Agent.Studio.SearchParameters.RemoveWordsIfNoResults",
+    "Algolia.Agent.Studio.StartPart.TypeValue",
+    "Algolia.Agent.Studio.StartStepPart.TypeValue",
+    "Algolia.Agent.Studio.StepStartPartV4.TypeValue",
+    "Algolia.Agent.Studio.StepStartPartV5.TypeValue",
+    "Algolia.Agent.Studio.TextPart.TypeValue",
+    "Algolia.Agent.Studio.TextPartAGUI.TypeValue",
+    "Algolia.Agent.Studio.TextPartV4.TypeValue",
+    "Algolia.Agent.Studio.TextPartV5.TypeValue",
+    "Algolia.Agent.Studio.ToolApprovalRequestPart.TypeValue",
+    "Algolia.Agent.Studio.ToolCallAGUI.TypeValue",
+    "Algolia.Agent.Studio.ToolCallPart.TypeValue",
+    "Algolia.Agent.Studio.ToolCallPartAGUI.TypeValue",
+    "Algolia.Agent.Studio.ToolCallResultPartAGUI.TypeValue",
+    "Algolia.Agent.Studio.ToolInvocationPartV4.TypeValue",
+    "Algolia.Agent.Studio.ToolMessageAGUI.Role",
+    "Algolia.Agent.Studio.ToolPartV5.State",
+    "Algolia.Agent.Studio.ToolResultOutput.TypeValue",
+    "Algolia.Agent.Studio.ToolResultPart.TypeValue",
+    "Algolia.Agent.Studio.TypoToleranceUnion.Choice",
+    "Algolia.Agent.Studio.UnknownToolConfig.TypeValue",
+    "Algolia.Agent.Studio.UserMessageAGUI.Role",
+    "Algolia.Agent.Studio.UserMessageV4.Role",
+    "Algolia.Agent.Studio.UserMessageV5.Role"
+  ],
+  "operations": {
+    "DELETE /1/agents/{agentId}": "v1.agents.delete(agentId:)",
+    "DELETE /1/agents/{agentId}/allowed-domains/bulk": "v1.agents.allowedDomains.bulk.delete(agentId:_:)",
+    "DELETE /1/agents/{agentId}/allowed-domains/{domainId}": "v1.agents.allowedDomains.delete(agentId:domainId:)",
+    "DELETE /1/agents/{agentId}/cache": "v1.agents.cache.delete(agentId:_:)",
+    "DELETE /1/agents/{agentId}/conversations": "v1.agents.conversations.delete(agentId:_:)",
+    "DELETE /1/agents/{agentId}/conversations/{conversationId}": "v1.agents.conversations.delete(agentId:conversationId:)",
+    "DELETE /1/providers/{providerId}": "v1.providers.delete(providerId:)",
+    "DELETE /1/secret-keys/{secretKeyId}": "v1.secretKeys.delete(secretKeyId:)",
+    "DELETE /1/user-data/{userToken}": "v1.userData.delete(userToken:)",
+    "GET /1/agents": "v1.agents.list(_:)",
+    "GET /1/agents/{agentId}": "v1.agents.get(agentId:)",
+    "GET /1/agents/{agentId}/allowed-domains": "v1.agents.allowedDomains.list(agentId:)",
+    "GET /1/agents/{agentId}/allowed-domains/{domainId}": "v1.agents.allowedDomains.get(agentId:domainId:)",
+    "GET /1/agents/{agentId}/conversations": "v1.agents.conversations.list(agentId:_:_:)",
+    "GET /1/agents/{agentId}/conversations/export": "v1.agents.conversations.export.list(agentId:_:_:)",
+    "GET /1/agents/{agentId}/conversations/{conversationId}": "v1.agents.conversations.get(agentId:conversationId:_:_:)",
+    "GET /1/configuration": "v1.configuration.get()",
+    "GET /1/configuration/conversation-usage": "v1.configuration.conversationUsage.get()",
+    "GET /1/providers": "v1.providers.list(_:)",
+    "GET /1/providers/models": "v1.providers.models.get()",
+    "GET /1/providers/{providerId}": "v1.providers.get(providerId:)",
+    "GET /1/providers/{providerId}/models": "v1.providers.models.list(providerId:)",
+    "GET /1/secret-keys": "v1.secretKeys.list(_:)",
+    "GET /1/secret-keys/{secretKeyId}": "v1.secretKeys.get(secretKeyId:)",
+    "GET /1/user-data/{userToken}": "v1.userData.get(userToken:)",
+    "PATCH /1/agents/{agentId}": "v1.agents.update(agentId:_:)",
+    "PATCH /1/configuration": "v1.configuration.update(_:)",
+    "PATCH /1/feedback": "v1.feedback.update(_:)",
+    "PATCH /1/providers/{providerId}": "v1.providers.update(providerId:_:)",
+    "PATCH /1/secret-keys/{secretKeyId}": "v1.secretKeys.update(secretKeyId:_:)",
+    "POST /1/agents": "v1.agents.create(_:)",
+    "POST /1/agents/{agentId}/allowed-domains": "v1.agents.allowedDomains.create(agentId:_:)",
+    "POST /1/agents/{agentId}/allowed-domains/bulk": "v1.agents.allowedDomains.bulk.create(agentId:_:)",
+    "POST /1/agents/{agentId}/completions": "v1.agents.completions(agentId:_:_:_:)",
+    "POST /1/agents/{agentId}/completions (stream)": "v1.agents.completionsStream(agentId:_:_:_:)",
+    "POST /1/agents/{agentId}/publish": "v1.agents.publish(agentId:)",
+    "POST /1/agents/{agentId}/tasks": "v1.agents.tasks(agentId:_:_:)",
+    "POST /1/agents/{agentId}/unpublish": "v1.agents.unpublish(agentId:)",
+    "POST /1/feedback": "v1.feedback.create(_:)",
+    "POST /1/providers": "v1.providers.create(_:)",
+    "POST /1/secret-keys": "v1.secretKeys.create(_:)",
+    "POST /1/unstable/context/compact": "v1.unstable.context.compact.create(_:)",
+    "POST /1/unstable/context/trim": "v1.unstable.context.trim.create(_:)"
+  },
+  "types": {
+    "AgentCompletionAlgoliaParams": "AgentCompletionAlgoliaParams",
+    "AgentCompletionRequest": "AgentCompletionRequest",
+    "AgentCompletionRequestUnion": "AgentCompletionRequestUnion",
+    "AgentTestConfiguration": "AgentTestConfiguration",
+    "AgentWithVersionResponse": "AgentWithVersionResponse",
+    "AguiCompletionRequest": "AguiCompletionRequest",
+    "AguiResume": "AguiResume",
+    "AlgoliaCompareProductsToolConfig": "AlgoliaCompareProductsToolConfig",
+    "AlgoliaGroupedResultsCompatToolConfig": "AlgoliaGroupedResultsCompatToolConfig",
+    "AlgoliaGroupedResultsToolConfig": "AlgoliaGroupedResultsToolConfig",
+    "AlgoliaRecommendToolConfig": "AlgoliaRecommendToolConfig",
+    "AlgoliaRecommendToolIndexConfig": "AlgoliaRecommendToolIndexConfig",
+    "AlgoliaSearchToolConfig": "AlgoliaSearchToolConfig",
+    "AlgoliaSearchToolIndexConfig": "AlgoliaSearchToolIndexConfig",
+    "AllowedDomainListResponse": "AllowedDomainListResponse",
+    "AllowedDomainResponse": "AllowedDomainResponse",
+    "AnthropicProviderInput": "AnthropicProviderInput",
+    "ApplicationConfigResponse": "ApplicationConfigResponse",
+    "AroundPrecisionUnion": "AroundPrecisionUnion",
+    "AroundRadiusUnion": "AroundRadiusUnion",
+    "AssistantMessageAGUI": "AssistantMessageAGUI",
+    "AssistantMessageV4": "AssistantMessageV4",
+    "AssistantMessageV5": "AssistantMessageV5",
+    "AssistantPartV4": "AssistantPartV4",
+    "AssistantPartV5": "AssistantPartV5",
+    "AzureOpenAIProviderCreateInput": "AzureOpenAIProviderCreateInput",
+    "AzureOpenAIProviderInput": "AzureOpenAIProviderInput",
+    "BaseProviderInput": "BaseProviderInput",
+    "BooleanParam": "BooleanParam",
+    "ClientSideToolConfig": "ClientSideToolConfig",
+    "ClientToolsArgsSchema": "ClientToolsArgsSchema",
+    "CompactionStats": "CompactionStats",
+    "ContextResponse": "ContextResponse",
+    "ContextStats": "ContextStats",
+    "ConversationBaseResponse": "ConversationBaseResponse",
+    "ConversationFullResponse": "ConversationFullResponse",
+    "ConversationMetadata": "ConversationMetadata",
+    "ConversationUsageResponse": "ConversationUsageResponse",
+    "DataGuardrailViolationPartV5": "DataGuardrailViolationPartV5",
+    "DataPartV5": "DataPartV5",
+    "DistinctUnion": "DistinctUnion",
+    "Episode": "Episode",
+    "FacetFiltersUnion": "FacetFiltersUnion",
+    "FacetFiltersUnionSearchParametersOverrides": "FacetFiltersUnionSearchParametersOverrides",
+    "Facets": "Facets",
+    "FacetsParam": "FacetsParam",
+    "FacetsUnion": "FacetsUnion",
+    "FeedbackResponse": "FeedbackResponse",
+    "FiltersParam": "FiltersParam",
+    "ForwardedProps": "ForwardedProps",
+    "FunctionCallAGUI": "FunctionCallAGUI",
+    "GoogleServiceAccountKey": "GoogleServiceAccountKey",
+    "GuardrailOutcome": "GuardrailOutcome",
+    "GuardrailViolationDataV5": "GuardrailViolationDataV5",
+    "IgnorePluralsUnion": "IgnorePluralsUnion",
+    "ImpactAnalytics": "ImpactAnalytics",
+    "IndexSearchParameters": "IndexSearchParameters",
+    "InputUnion": "InputUnion",
+    "InputUnionProviderAuthenticationResponse": "InputUnionProviderAuthenticationResponse",
+    "InsideBoundingBoxUnion": "InsideBoundingBoxUnion",
+    "InsidePolygonUnion": "InsidePolygonUnion",
+    "ItemsUnion": "ItemsUnion",
+    "ItemsUnionAguiCompletionRequest": "ItemsUnionAguiCompletionRequest",
+    "ManagedProviderResponseInput": "ManagedProviderResponseInput",
+    "McpServerToolConfig": "McpServerToolConfig",
+    "McpToolConfig": "McpToolConfig",
+    "MemoryRecord": "MemoryRecord",
+    "MessageEvent": "MessageEvent",
+    "MessagePart": "MessagePart",
+    "MessagePartAssistantMessageAGUI": "MessagePartAssistantMessageAGUI",
+    "MessageResponse": "MessageResponse",
+    "MessageV4": "MessageV4",
+    "MessageV5": "MessageV5",
+    "MessagesUnion": "MessagesUnion",
+    "MistralProviderInput": "MistralProviderInput",
+    "NumberParam": "NumberParam",
+    "NumberParamConstraint": "NumberParamConstraint",
+    "NumericFiltersUnion": "NumericFiltersUnion",
+    "OpenAICompatibleProviderInput": "OpenAICompatibleProviderInput",
+    "OpenAIProviderInput": "OpenAIProviderInput",
+    "OptionalFiltersUnion": "OptionalFiltersUnion",
+    "OptionalWordsUnion": "OptionalWordsUnion",
+    "PaginatedAgentsResponse": "PaginatedAgentsResponse",
+    "PaginatedConversationsResponse": "PaginatedConversationsResponse",
+    "PaginatedProviderAuthenticationsResponse": "PaginatedProviderAuthenticationsResponse",
+    "PaginatedSecretKeysResponse": "PaginatedSecretKeysResponse",
+    "PaginationMetadata": "PaginationMetadata",
+    "PromptShortcutResponse": "PromptShortcutResponse",
+    "ProviderAuthenticationResponse": "ProviderAuthenticationResponse",
+    "ProviderInput": "ProviderInput",
+    "ReRankingApplyFilterUnion": "ReRankingApplyFilterUnion",
+    "ReasoningMessageAGUI": "ReasoningMessageAGUI",
+    "ReasoningPart": "ReasoningPart",
+    "ReasoningPartAGUI": "ReasoningPartAGUI",
+    "ReasoningPartV4": "ReasoningPartV4",
+    "ReasoningPartV5": "ReasoningPartV5",
+    "RemoveStopWordsUnion": "RemoveStopWordsUnion",
+    "SearchParameters": "SearchParameters",
+    "SearchParametersOverrides": "SearchParametersOverrides",
+    "SecretKeyResponse": "SecretKeyResponse",
+    "StartPart": "StartPart",
+    "StartStepPart": "StartStepPart",
+    "StepStartPartV4": "StepStartPartV4",
+    "StepStartPartV5": "StepStartPartV5",
+    "StringArrayParam": "StringArrayParam",
+    "StringArrayParamConstraint": "StringArrayParamConstraint",
+    "TagFiltersUnion": "TagFiltersUnion",
+    "TaskResponse": "TaskResponse",
+    "TextParam": "TextParam",
+    "TextPart": "TextPart",
+    "TextPartAGUI": "TextPartAGUI",
+    "TextPartV4": "TextPartV4",
+    "TextPartV5": "TextPartV5",
+    "ToolApprovalAGUI": "ToolApprovalAGUI",
+    "ToolApprovalRequestPart": "ToolApprovalRequestPart",
+    "ToolCallAGUI": "ToolCallAGUI",
+    "ToolCallPart": "ToolCallPart",
+    "ToolCallPartAGUI": "ToolCallPartAGUI",
+    "ToolCallResultPartAGUI": "ToolCallResultPartAGUI",
+    "ToolConfigInput": "ToolConfigInput",
+    "ToolConfigOrBooleanUnion": "ToolConfigOrBooleanUnion",
+    "ToolConfigOutput": "ToolConfigOutput",
+    "ToolInvocationPartV4": "ToolInvocationPartV4",
+    "ToolInvocationV4": "ToolInvocationV4",
+    "ToolMessageAGUI": "ToolMessageAGUI",
+    "ToolPartV5": "ToolPartV5",
+    "ToolResultOutput": "ToolResultOutput",
+    "ToolResultPart": "ToolResultPart",
+    "TypoToleranceUnion": "TypoToleranceUnion",
+    "UnknownToolConfig": "UnknownToolConfig",
+    "UserDataResponse": "UserDataResponse",
+    "UserMessageAGUI": "UserMessageAGUI",
+    "UserMessageMetadataAGUI": "UserMessageMetadataAGUI",
+    "UserMessageMetadataV5": "UserMessageMetadataV5",
+    "UserMessageV4": "UserMessageV4",
+    "UserMessageV5": "UserMessageV5",
+    "VertexAIProviderInput": "VertexAIProviderInput",
+    "XAIProviderInput": "XAIProviderInput"
+  }
+}

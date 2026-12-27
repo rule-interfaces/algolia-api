@@ -1,0 +1,17 @@
+{
+  "namespace": "Algolia.Personalization.Advanced",
+  "module": "Algolia Personalization Advanced",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    }
+  },
+  "steps": {
+    "/2": "v2",
+    "/2/users/{userID}": "user"
+  },
+  "operations": {
+    "GET /2/users": "list"
+  }
+}

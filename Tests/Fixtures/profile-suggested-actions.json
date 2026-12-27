@@ -1,0 +1,23 @@
+{
+  "namespace": "Algolia.Suggested.Actions",
+  "module": "Algolia Suggested Actions",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    }
+  },
+  "spelling": {
+    "verb": ":"
+  },
+  "steps": {
+    "/2": "v2",
+    "/2/suggested-actions/{suggestionID}": "suggestion",
+    "/2/goals/{goalID}": "goal"
+  },
+  "operations": {
+    "GET /2/suggested-actions": "list",
+    "GET /2/goals": "list",
+    "GET /2/goals/{goalID}/suggestions": "list"
+  }
+}

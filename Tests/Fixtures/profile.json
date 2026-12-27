@@ -1,0 +1,110 @@
+{
+  "namespace": "Algolia",
+  "module": "Algolia",
+  "also": [
+    "Tests/Fixtures/recommend.yml",
+    "Tests/Fixtures/composition.yml"
+  ],
+  "renames": {
+    "Tests/Fixtures/recommend.yml": {
+      "facets": "RecommendFacets",
+      "facetOrdering": "RecommendFacetOrdering",
+      "renderingContent": "RecommendRenderingContent",
+      "baseSearchResponse": "RecommendBaseSearchResponse"
+    },
+    "Tests/Fixtures/composition.yml": {
+      "enableRules": "CompositionEnableRules",
+      "facets": "CompositionFacets",
+      "ruleContexts": "CompositionRuleContexts",
+      "params": "CompositionParams",
+      "facetOrdering": "CompositionFacetOrdering",
+      "hit": "CompositionHit",
+      "searchResponse": "CompositionSearchResponse",
+      "searchForFacetValuesResponse": "CompositionSearchForFacetValuesResponse",
+      "action": "CompositionAction",
+      "condition": "CompositionCondition",
+      "GetTaskResponse": "CompositionGetTaskResponse",
+      "renderingContent": "CompositionRenderingContent",
+      "baseSearchResponse": "CompositionBaseSearchResponse"
+    }
+  },
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/waitForApiKey": null,
+      "/waitForTask": null,
+      "/waitForAppTask": null,
+      "/browseObjects": null,
+      "/generateSecuredApiKey": null,
+      "/accountCopyIndex": null,
+      "/replaceAllObjects": null,
+      "/replaceAllObjectsWithTransformation": null,
+      "/chunkedBatch": null,
+      "/saveObjects": null,
+      "/saveObjectsWithTransformation": null,
+      "/deleteObjects": null,
+      "/partialUpdateObjects": null,
+      "/partialUpdateObjectsWithTransformation": null,
+      "/indexExists": null,
+      "/setClientApiKey": null,
+      "/waitForCompositionTask": null
+    },
+    "components": {
+      "schemas": {
+        "resultsCompositionsResponse": {
+          "properties": {
+            "compositions": {
+              "type": "object"
+            }
+          }
+        },
+        "searchParamsString": {
+          "required": [
+            "params"
+          ]
+        },
+        "SearchForFacets": {
+          "required": [
+            "facet",
+            "type"
+          ]
+        }
+      }
+    }
+  },
+  "types": {
+    "Condition": "RecommendCondition",
+    "Consequence": "RecommendConsequence",
+    "personalization": "PersonalizationScores"
+  },
+  "steps": {
+    "/1": "v1",
+    "/1/indexes/{indexName}": "index",
+    "/1/indexes/*": "all",
+    "/1/indexes/{indexName}/facets/{facetName}": "facet",
+    "/1/indexes/{indexName}/{objectID}": "object",
+    "/1/keys/{key}": "key",
+    "/1/dictionaries/{dictionaryName}": "dictionary",
+    "/1/dictionaries/*": "all",
+    "/1/clusters/mapping/{userID}": "user",
+    "/1/security/sources/{source}": "source",
+    "/1/task/{taskID}": "task",
+    "/1/indexes/{indexName}/task/{taskID}": "task",
+    "/1/indexes/{indexName}/{model}/recommend/rules/{objectID}": "object",
+    "/1/indexes/{indexName}/{model}/task/{taskID}": "task",
+    "/1/compositions/{compositionID}": "composition",
+    "/1/compositions/{compositionID}/facets/{facetName}": "facet",
+    "/1/compositions/*": "all",
+    "/1/compositions/{compositionID}/rules/{objectID}": "object",
+    "/1/compositions/{compositionID}/task/{taskID}": "task"
+  },
+  "operations": {
+    "GET /1/keys": "list",
+    "GET /1/clusters/mapping": "list",
+    "GET /1/clusters": "list",
+    "GET /1/logs": "list",
+    "GET /1/indexes": "list",
+    "GET /1/compositions": "list",
+    "POST /1/indexes/{indexName}": "create"
+  }
+}

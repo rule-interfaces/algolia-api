@@ -1,0 +1,46 @@
+{
+  "namespace": "Algolia.Crawler",
+  "module": "Algolia Crawler",
+  "corrections": {
+    "paths": {
+      "/1/crawlers/{id}/delete_runs": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/CrawlerLogID"
+                  }
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "items": {
+                      "$ref": "#/components/schemas/CrawlerLogID"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "steps": {
+    "/1": "v1",
+    "/1/crawlers/{id}/tasks/{taskID}": "task"
+  },
+  "operations": {
+    "GET /1/crawlers": "list",
+    "GET /1/crawlers/{id}/crawl_runs": "list",
+    "GET /1/crawlers/{id}/config/versions": "list",
+    "GET /1/domains": "list"
+  }
+}

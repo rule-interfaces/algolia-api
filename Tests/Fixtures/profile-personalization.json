@@ -1,0 +1,13 @@
+{
+  "namespace": "Algolia.Personalization",
+  "module": "Algolia Personalization",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    }
+  },
+  "steps": {
+    "/1": "v1"
+  }
+}

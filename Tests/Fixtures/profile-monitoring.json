@@ -1,0 +1,34 @@
+{
+  "namespace": "Algolia.Monitoring",
+  "module": "Algolia Monitoring",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    },
+    "components": {
+      "responses": {
+        "LatencyResponse": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "metrics": {
+                    "properties": {
+                      "latency": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "steps": {
+    "/1": "v1"
+  }
+}

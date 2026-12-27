@@ -1,0 +1,117 @@
+{
+  "calls": {
+    "DELETE /2/users/{userID}": "v2.user(_:).delete",
+    "GET /2/config": "v2.config.get",
+    "GET /2/realtime/users/{userToken}": "v2.realtime.userToken(_:).get",
+    "GET /2/users": "v2.users.list",
+    "GET /2/users/{userID}": "v2.user(_:).get",
+    "POST /2/realtime/users/{userToken}/compute": "v2.realtime.userToken(_:).compute",
+    "PUT /2/config": "v2.config.replace"
+  },
+  "cases": {
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.Indices.Source.TypeValue": {
+      "insights": "insights"
+    },
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.PersonalizationReRanking": {
+      "high": "high",
+      "low": "low",
+      "maximum": "maximum",
+      "medium": "medium",
+      "none": "none"
+    },
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.ProfileType": {
+      "basic": "basic"
+    },
+    "Algolia.Personalization.Advanced.ConfigurationObject.PersonalizationReRanking": {
+      "high": "high",
+      "low": "low",
+      "maximum": "maximum",
+      "medium": "medium",
+      "none": "none"
+    },
+    "Algolia.Personalization.Advanced.ConfigurationObject.ProfileType": {
+      "basic": "basic"
+    },
+    "Algolia.Personalization.Advanced.ConfigurationStatus.Errors": {
+      "all_attr_value_filtered": "allAttrValueFiltered",
+      "all_facets_invalid": "allFacetsInvalid",
+      "blocked": "blocked",
+      "deleted": "deleted",
+      "invalid_config": "invalidConfig",
+      "missing_index": "missingIndex",
+      "no_events_last_30_days": "noEventsLast30Days",
+      "no_perso_access": "noPersoAccess",
+      "pending_pipelines": "pendingPipelines"
+    },
+    "Algolia.Personalization.Advanced.ConfigurationStatus.TypeValue": {
+      "active": "active",
+      "paused": "paused",
+      "pending": "pending"
+    },
+    "Algolia.Personalization.Advanced.Event.Subtype": {
+      "addToCart": "addToCart",
+      "purchase": "purchase"
+    },
+    "Algolia.Personalization.Advanced.Event.TypeValue": {
+      "click": "click",
+      "conversion": "conversion",
+      "view": "view"
+    },
+    "Algolia.Personalization.Advanced.SearchFilters.Strategy": {
+      "historical": "historical",
+      "hybrid": "hybrid",
+      "session": "session"
+    },
+    "Algolia.Personalization.Advanced.User.TypeValue": {
+      "basic": "basic",
+      "predictive": "predictive",
+      "realtime": "realtime"
+    }
+  },
+  "nested": [
+    "Algolia.Personalization.Advanced.API.V2.Config.Reply.Replace",
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace",
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.Indices",
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.Indices.Source",
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.Indices.Source.TypeValue",
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.PersonalizationReRanking",
+    "Algolia.Personalization.Advanced.API.V2.Config.Request.Replace.ProfileType",
+    "Algolia.Personalization.Advanced.API.V2.Realtime.Users.Reply.Compute",
+    "Algolia.Personalization.Advanced.API.V2.Users.Reply.Delete",
+    "Algolia.Personalization.Advanced.API.V2.Users.Reply.List",
+    "Algolia.Personalization.Advanced.API.V2.Users.Request.ListQuery",
+    "Algolia.Personalization.Advanced.ConfigurationObject.Indices",
+    "Algolia.Personalization.Advanced.ConfigurationObject.Indices.Source",
+    "Algolia.Personalization.Advanced.ConfigurationObject.PersonalizationReRanking",
+    "Algolia.Personalization.Advanced.ConfigurationObject.ProfileType",
+    "Algolia.Personalization.Advanced.ConfigurationStatus.Errors",
+    "Algolia.Personalization.Advanced.ConfigurationStatus.TypeValue",
+    "Algolia.Personalization.Advanced.Event.Subtype",
+    "Algolia.Personalization.Advanced.Event.TypeValue",
+    "Algolia.Personalization.Advanced.SearchFilters.Strategy",
+    "Algolia.Personalization.Advanced.User.Affinities",
+    "Algolia.Personalization.Advanced.User.TypeValue"
+  ],
+  "operations": {
+    "DELETE /2/users/{userID}": "v2.users.delete(userId:)",
+    "GET /2/config": "v2.config.get()",
+    "GET /2/realtime/users/{userToken}": "v2.realtime.users.get(userToken:)",
+    "GET /2/users": "v2.users.list(_:)",
+    "GET /2/users/{userID}": "v2.users.get(userId:)",
+    "POST /2/realtime/users/{userToken}/compute": "v2.realtime.users.compute(userToken:)",
+    "PUT /2/config": "v2.config.replace(_:)"
+  },
+  "types": {
+    "Configuration_status": "ConfigurationStatus",
+    "RealtimeUser": "RealtimeUser",
+    "configurationObject": "ConfigurationObject",
+    "event": "Event",
+    "events": "Events",
+    "features": "Features",
+    "issue": "Issue",
+    "realtime": "Realtime",
+    "searchFilter": "SearchFilter",
+    "searchFilters": "SearchFilters",
+    "user": "User"
+  }
+}

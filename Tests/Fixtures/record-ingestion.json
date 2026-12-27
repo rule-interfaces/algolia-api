@@ -1,0 +1,866 @@
+{
+  "calls": {
+    "DELETE /1/authentications/{authenticationID}": "v1.authentication(_:).delete",
+    "DELETE /1/destinations/{destinationID}": "v1.destination(_:).delete",
+    "DELETE /1/sources/{sourceID}": "v1.source(_:).delete",
+    "DELETE /1/tasks/{taskID}": "v1.task(_:).delete",
+    "DELETE /1/transformations/{transformationID}": "v1.transformation(_:).delete",
+    "DELETE /2/tasks/{taskID}": "v2.task(_:).delete",
+    "GET /1/authentications": "v1.authentications.list",
+    "GET /1/authentications/{authenticationID}": "v1.authentication(_:).get",
+    "GET /1/destinations": "v1.destinations.list",
+    "GET /1/destinations/{destinationID}": "v1.destination(_:).get",
+    "GET /1/runs": "v1.runs.list",
+    "GET /1/runs/{runID}": "v1.run(_:).get",
+    "GET /1/runs/{runID}/events": "v1.run(_:).events.list",
+    "GET /1/runs/{runID}/events/{eventID}": "v1.run(_:).event(_:).get",
+    "GET /1/sources": "v1.sources.list",
+    "GET /1/sources/{sourceID}": "v1.source(_:).get",
+    "GET /1/tasks": "v1.tasks.list",
+    "GET /1/tasks/{taskID}": "v1.task(_:).get",
+    "GET /1/transformations": "v1.transformations.list",
+    "GET /1/transformations/{transformationID}": "v1.transformation(_:).get",
+    "GET /2/tasks": "v2.tasks.list",
+    "GET /2/tasks/{taskID}": "v2.task(_:).get",
+    "PATCH /1/authentications/{authenticationID}": "v1.authentication(_:).update",
+    "PATCH /1/destinations/{destinationID}": "v1.destination(_:).update",
+    "PATCH /1/sources/{sourceID}": "v1.source(_:).update",
+    "PATCH /1/tasks/{taskID}": "v1.task(_:).update",
+    "PATCH /2/tasks/{taskID}": "v2.task(_:).update",
+    "POST /1/authentications": "v1.authentications.create",
+    "POST /1/authentications/search": "v1.authentications.search.create",
+    "POST /1/destinations": "v1.destinations.create",
+    "POST /1/destinations/search": "v1.destinations.search.create",
+    "POST /1/push/{indexName}": "v1.index(_:).create",
+    "POST /1/sources": "v1.sources.create",
+    "POST /1/sources/search": "v1.sources.search.create",
+    "POST /1/sources/validate": "v1.sources.validate.create",
+    "POST /1/sources/{sourceID}/discover": "v1.source(_:).discover",
+    "POST /1/sources/{sourceID}/run": "v1.source(_:).run",
+    "POST /1/sources/{sourceID}/validate": "v1.source(_:).validate",
+    "POST /1/tasks": "v1.tasks.create",
+    "POST /1/tasks/search": "v1.tasks.search.create",
+    "POST /1/tasks/{taskID}/run": "v1.task(_:).run",
+    "POST /1/transformations": "v1.transformations.create",
+    "POST /1/transformations/search": "v1.transformations.search.create",
+    "POST /1/transformations/try": "v1.transformations.try.create",
+    "POST /1/transformations/{transformationID}/try": "v1.transformation(_:).try",
+    "POST /2/tasks": "v2.tasks.create",
+    "POST /2/tasks/search": "v2.tasks.search.create",
+    "POST /2/tasks/{taskID}/push": "v2.task(_:).push",
+    "POST /2/tasks/{taskID}/run": "v2.task(_:).run",
+    "PUT /1/tasks/{taskID}/disable": "v1.task(_:).disable.replace",
+    "PUT /1/tasks/{taskID}/enable": "v1.task(_:).enable.replace",
+    "PUT /1/transformations/{transformationID}": "v1.transformation(_:).replace",
+    "PUT /2/tasks/{taskID}": "v2.task(_:).replace",
+    "PUT /2/tasks/{taskID}/disable": "v2.task(_:).disable.replace",
+    "PUT /2/tasks/{taskID}/enable": "v2.task(_:).enable.replace"
+  },
+  "cases": {
+    "Algolia.Ingestion.API.V1.Authentications.Request.Create.Platform": {
+      "bigcommerce": "bigcommerce",
+      "commercetools": "commercetools",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.API.V1.Authentications.Request.Create.TypeValue": {
+      "algolia": "algolia",
+      "algoliaInsights": "algoliaInsights",
+      "apiKey": "apiKey",
+      "basic": "basic",
+      "googleServiceAccount": "googleServiceAccount",
+      "oauth": "oauth",
+      "secrets": "secrets"
+    },
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery.Sort": {
+      "createdAt": "createdAt",
+      "name": "name",
+      "platform": "platform",
+      "type": "type",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery.TypeValue": {
+      "algolia": "algolia",
+      "algoliaInsights": "algoliaInsights",
+      "apiKey": "apiKey",
+      "basic": "basic",
+      "googleServiceAccount": "googleServiceAccount",
+      "oauth": "oauth",
+      "secrets": "secrets"
+    },
+    "Algolia.Ingestion.API.V1.Destinations.Request.Create.TypeValue": {
+      "insights": "insights",
+      "search": "search"
+    },
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery.Sort": {
+      "createdAt": "createdAt",
+      "name": "name",
+      "type": "type",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery.TypeValue": {
+      "insights": "insights",
+      "search": "search"
+    },
+    "Algolia.Ingestion.API.V1.Push.Request.Create.Action": {
+      "addObject": "addObject",
+      "clear": "clear",
+      "delete": "delete",
+      "deleteObject": "deleteObject",
+      "partialUpdateObject": "partialUpdateObject",
+      "partialUpdateObjectNoCreate": "partialUpdateObjectNoCreate",
+      "updateObject": "updateObject"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.Sort": {
+      "publishedAt": "publishedAt",
+      "status": "status",
+      "type": "type"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.Status": {
+      "created": "created",
+      "critical": "critical",
+      "failed": "failed",
+      "retried": "retried",
+      "started": "started",
+      "succeeded": "succeeded"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.TypeValue": {
+      "fetch": "fetch",
+      "log": "log",
+      "record": "record",
+      "transform": "transform"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.Sort": {
+      "createdAt": "createdAt",
+      "status": "status",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.Status": {
+      "created": "created",
+      "finished": "finished",
+      "skipped": "skipped",
+      "started": "started"
+    },
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.TypeValue": {
+      "discover": "discover",
+      "push": "push",
+      "reindex": "reindex",
+      "update": "update",
+      "validate": "validate"
+    },
+    "Algolia.Ingestion.API.V1.Sources.Request.Create.TypeValue": {
+      "algoliaIndex": "algoliaIndex",
+      "bigcommerce": "bigcommerce",
+      "bigquery": "bigquery",
+      "commercetools": "commercetools",
+      "csv": "csv",
+      "docker": "docker",
+      "ga4BigqueryExport": "ga4BigqueryExport",
+      "json": "json",
+      "push": "push",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery.Sort": {
+      "createdAt": "createdAt",
+      "name": "name",
+      "type": "type",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery.TypeValue": {
+      "algoliaIndex": "algoliaIndex",
+      "bigcommerce": "bigcommerce",
+      "bigquery": "bigquery",
+      "commercetools": "commercetools",
+      "csv": "csv",
+      "docker": "docker",
+      "ga4BigqueryExport": "ga4BigqueryExport",
+      "json": "json",
+      "push": "push",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.API.V1.Sources.Request.Run.EntityType": {
+      "collection": "collection",
+      "product": "product"
+    },
+    "Algolia.Ingestion.API.V1.Sources.Validate.Request.Create.TypeValue": {
+      "algoliaIndex": "algoliaIndex",
+      "bigcommerce": "bigcommerce",
+      "bigquery": "bigquery",
+      "commercetools": "commercetools",
+      "csv": "csv",
+      "docker": "docker",
+      "ga4BigqueryExport": "ga4BigqueryExport",
+      "json": "json",
+      "push": "push",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.API.V1.Tasks.Request.Create.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.Sort": {
+      "action": "action",
+      "createdAt": "createdAt",
+      "enabled": "enabled",
+      "triggerType": "triggerType",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.TriggerType": {
+      "onDemand": "onDemand",
+      "schedule": "schedule",
+      "streaming": "streaming",
+      "subscription": "subscription"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Request.Create.TypeValue": {
+      "code": "code",
+      "noCode": "noCode"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery.Sort": {
+      "createdAt": "createdAt",
+      "name": "name",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery.TypeValue": {
+      "code": "code",
+      "noCode": "noCode"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Request.Replace.TypeValue": {
+      "code": "code",
+      "noCode": "noCode"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Request.TryTransformationID.TypeValue": {
+      "code": "code",
+      "noCode": "noCode"
+    },
+    "Algolia.Ingestion.API.V1.Transformations.Try.Request.Create.TypeValue": {
+      "code": "code",
+      "noCode": "noCode"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.Create.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.Create.SubscriptionAction": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.Sort": {
+      "action": "action",
+      "createdAt": "createdAt",
+      "enabled": "enabled",
+      "triggerType": "triggerType",
+      "updatedAt": "updatedAt"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.SourceType": {
+      "algoliaIndex": "algoliaIndex",
+      "bigcommerce": "bigcommerce",
+      "bigquery": "bigquery",
+      "commercetools": "commercetools",
+      "csv": "csv",
+      "docker": "docker",
+      "ga4BigqueryExport": "ga4BigqueryExport",
+      "json": "json",
+      "push": "push",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.TriggerType": {
+      "onDemand": "onDemand",
+      "schedule": "schedule",
+      "streaming": "streaming",
+      "subscription": "subscription"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.Push.Action": {
+      "addObject": "addObject",
+      "clear": "clear",
+      "delete": "delete",
+      "deleteObject": "deleteObject",
+      "partialUpdateObject": "partialUpdateObject",
+      "partialUpdateObjectNoCreate": "partialUpdateObjectNoCreate",
+      "updateObject": "updateObject"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.Replace.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.Replace.SubscriptionAction": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.API.V2.Tasks.Request.Update.SubscriptionAction": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.AuthInput": {
+      "AuthAPIKey": "authApiKey",
+      "AuthAlgolia": "authAlgolia",
+      "AuthAlgoliaInsights": "authAlgoliaInsights",
+      "AuthBasic": "authBasic",
+      "AuthGoogleServiceAccount": "authGoogleServiceAccount",
+      "AuthOAuth": "authOAuth",
+      "AuthSecrets": "authSecrets"
+    },
+    "Algolia.Ingestion.AuthInputPartial": {
+      "AuthAPIKeyPartial": "authApiKeyPartial",
+      "AuthAlgoliaInsightsPartial": "authAlgoliaInsightsPartial",
+      "AuthAlgoliaPartial": "authAlgoliaPartial",
+      "AuthBasicPartial": "authBasicPartial",
+      "AuthGoogleServiceAccountPartial": "authGoogleServiceAccountPartial",
+      "AuthOAuthPartial": "authOAuthPartial",
+      "AuthSecrets": "authSecrets"
+    },
+    "Algolia.Ingestion.Authentication.Platform": {
+      "bigcommerce": "bigcommerce",
+      "commercetools": "commercetools",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.Authentication.TypeValue": {
+      "algolia": "algolia",
+      "algoliaInsights": "algoliaInsights",
+      "apiKey": "apiKey",
+      "basic": "basic",
+      "googleServiceAccount": "googleServiceAccount",
+      "oauth": "oauth",
+      "secrets": "secrets"
+    },
+    "Algolia.Ingestion.AuthenticationCreate.Platform": {
+      "bigcommerce": "bigcommerce",
+      "commercetools": "commercetools",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.AuthenticationCreate.TypeValue": {
+      "algolia": "algolia",
+      "algoliaInsights": "algoliaInsights",
+      "apiKey": "apiKey",
+      "basic": "basic",
+      "googleServiceAccount": "googleServiceAccount",
+      "oauth": "oauth",
+      "secrets": "secrets"
+    },
+    "Algolia.Ingestion.Destination.TypeValue": {
+      "insights": "insights",
+      "search": "search"
+    },
+    "Algolia.Ingestion.DestinationInput.RecordType": {
+      "collection": "collection",
+      "product": "product",
+      "variant": "variant"
+    },
+    "Algolia.Ingestion.DestinationUpdateInput.RecordType": {
+      "collection": "collection",
+      "product": "product",
+      "variant": "variant"
+    },
+    "Algolia.Ingestion.DockerStreams.SyncMode": {
+      "fullTable": "fullTable",
+      "incremental": "incremental"
+    },
+    "Algolia.Ingestion.Event.Status": {
+      "created": "created",
+      "critical": "critical",
+      "failed": "failed",
+      "retried": "retried",
+      "started": "started",
+      "succeeded": "succeeded"
+    },
+    "Algolia.Ingestion.Event.TypeValue": {
+      "fetch": "fetch",
+      "log": "log",
+      "record": "record",
+      "transform": "transform"
+    },
+    "Algolia.Ingestion.MappingInput.Format": {
+      "mappingkit/v1": "mappingkitV1"
+    },
+    "Algolia.Ingestion.OnDemandTrigger.TypeValue": {
+      "onDemand": "onDemand"
+    },
+    "Algolia.Ingestion.OnDemandTriggerInput.TypeValue": {
+      "onDemand": "onDemand"
+    },
+    "Algolia.Ingestion.PlatformWithNoneForm": {
+      "Platform": "any",
+      "platformNone": "none"
+    },
+    "Algolia.Ingestion.PlatformWithNoneForm.Any": {
+      "bigcommerce": "bigcommerce",
+      "commercetools": "commercetools",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.Run.Outcome": {
+      "failure": "failure",
+      "success": "success"
+    },
+    "Algolia.Ingestion.Run.ReasonCode": {
+      "blocking": "blocking",
+      "cancelled": "cancelled",
+      "critical": "critical",
+      "idle": "idle",
+      "internal": "internal",
+      "lacking_events": "lackingEvents",
+      "no_events": "noEvents",
+      "ok": "ok",
+      "too_many_errors": "tooManyErrors"
+    },
+    "Algolia.Ingestion.Run.Status": {
+      "created": "created",
+      "finished": "finished",
+      "skipped": "skipped",
+      "started": "started"
+    },
+    "Algolia.Ingestion.Run.TypeValue": {
+      "discover": "discover",
+      "push": "push",
+      "reindex": "reindex",
+      "update": "update",
+      "validate": "validate"
+    },
+    "Algolia.Ingestion.ScheduleTrigger.TypeValue": {
+      "schedule": "schedule"
+    },
+    "Algolia.Ingestion.ScheduleTriggerInput.TypeValue": {
+      "schedule": "schedule"
+    },
+    "Algolia.Ingestion.Source.TypeValue": {
+      "algoliaIndex": "algoliaIndex",
+      "bigcommerce": "bigcommerce",
+      "bigquery": "bigquery",
+      "commercetools": "commercetools",
+      "csv": "csv",
+      "docker": "docker",
+      "ga4BigqueryExport": "ga4BigqueryExport",
+      "json": "json",
+      "push": "push",
+      "shopify": "shopify"
+    },
+    "Algolia.Ingestion.SourceBigQuery.DataType": {
+      "ga360": "ga360",
+      "ga4": "ga4"
+    },
+    "Algolia.Ingestion.SourceCSV.Mapping": {
+      "boolean": "boolean",
+      "float": "float",
+      "integer": "integer",
+      "json": "json",
+      "string": "string"
+    },
+    "Algolia.Ingestion.SourceCSV.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Algolia.Ingestion.SourceInput": {
+      "SourceAlgoliaIndex": "sourceAlgoliaIndex",
+      "SourceBigCommerce": "sourceBigCommerce",
+      "SourceBigQuery": "sourceBigQuery",
+      "SourceCSV": "sourceCsv",
+      "SourceCommercetools": "sourceCommercetools",
+      "SourceDocker": "sourceDocker",
+      "SourceGA4BigQueryExport": "sourceGa4BigQueryExport",
+      "SourceJSON": "sourceJson",
+      "SourceShopify": "sourceShopify"
+    },
+    "Algolia.Ingestion.SourceJSON.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Algolia.Ingestion.SourceUpdateInput": {
+      "SourceBigQuery": "sourceBigQuery",
+      "SourceCSV": "sourceCsv",
+      "SourceGA4BigQueryExport": "sourceGa4BigQueryExport",
+      "SourceJSON": "sourceJson",
+      "SourceUpdateAlgoliaIndex": "sourceUpdateAlgoliaIndex",
+      "SourceUpdateCommercetools": "sourceUpdateCommercetools",
+      "SourceUpdateDocker": "sourceUpdateDocker",
+      "SourceUpdateShopify": "sourceUpdateShopify"
+    },
+    "Algolia.Ingestion.StreamingTrigger.TypeValue": {
+      "streaming": "streaming"
+    },
+    "Algolia.Ingestion.SubscriptionTrigger.TypeValue": {
+      "subscription": "subscription"
+    },
+    "Algolia.Ingestion.Task.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.Task.SubscriptionAction": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.TaskCreateTrigger": {
+      "OnDemandTriggerInput": "onDemandTriggerInput",
+      "ScheduleTriggerInput": "scheduleTriggerInput",
+      "StreamingTrigger": "streamingTrigger",
+      "SubscriptionTrigger": "subscriptionTrigger"
+    },
+    "Algolia.Ingestion.TaskInput": {
+      "DockerStreamsInput": "dockerStreamsInput",
+      "ShopifyInput": "shopifyInput",
+      "StreamingInput": "streamingInput"
+    },
+    "Algolia.Ingestion.TaskV1.Action": {
+      "append": "append",
+      "partial": "partial",
+      "partialNoCreate": "partialNoCreate",
+      "replace": "replace",
+      "save": "save"
+    },
+    "Algolia.Ingestion.Transformation.TypeValue": {
+      "code": "code",
+      "noCode": "noCode"
+    },
+    "Algolia.Ingestion.TransformationInput": {
+      "TransformationCode": "transformationCode",
+      "TransformationNoCode": "transformationNoCode"
+    },
+    "Algolia.Ingestion.Trigger": {
+      "OnDemandTrigger": "onDemandTrigger",
+      "ScheduleTrigger": "scheduleTrigger",
+      "StreamingTrigger": "streamingTrigger",
+      "SubscriptionTrigger": "subscriptionTrigger"
+    }
+  },
+  "nested": [
+    "Algolia.Ingestion.API.V1.Authentications.Reply.List",
+    "Algolia.Ingestion.API.V1.Authentications.Request.Create",
+    "Algolia.Ingestion.API.V1.Authentications.Request.Create.Platform",
+    "Algolia.Ingestion.API.V1.Authentications.Request.Create.TypeValue",
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Authentications.Request.ListQuery.TypeValue",
+    "Algolia.Ingestion.API.V1.Authentications.Request.Update",
+    "Algolia.Ingestion.API.V1.Authentications.Search.Request.Create",
+    "Algolia.Ingestion.API.V1.Destinations.Reply.List",
+    "Algolia.Ingestion.API.V1.Destinations.Request.Create",
+    "Algolia.Ingestion.API.V1.Destinations.Request.Create.TypeValue",
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Destinations.Request.ListQuery.TypeValue",
+    "Algolia.Ingestion.API.V1.Destinations.Request.Update",
+    "Algolia.Ingestion.API.V1.Destinations.Search.Request.Create",
+    "Algolia.Ingestion.API.V1.Push.Request.Create",
+    "Algolia.Ingestion.API.V1.Push.Request.Create.Action",
+    "Algolia.Ingestion.API.V1.Push.Request.Create.Records",
+    "Algolia.Ingestion.API.V1.Push.Request.CreateQuery",
+    "Algolia.Ingestion.API.V1.Runs.Events.Reply.List",
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.Status",
+    "Algolia.Ingestion.API.V1.Runs.Events.Request.ListQuery.TypeValue",
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.Status",
+    "Algolia.Ingestion.API.V1.Runs.Request.ListQuery.TypeValue",
+    "Algolia.Ingestion.API.V1.Sources.Reply.List",
+    "Algolia.Ingestion.API.V1.Sources.Reply.Run",
+    "Algolia.Ingestion.API.V1.Sources.Request.Create",
+    "Algolia.Ingestion.API.V1.Sources.Request.Create.TypeValue",
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Sources.Request.ListQuery.TypeValue",
+    "Algolia.Ingestion.API.V1.Sources.Request.Run",
+    "Algolia.Ingestion.API.V1.Sources.Request.Run.EntityType",
+    "Algolia.Ingestion.API.V1.Sources.Request.Update",
+    "Algolia.Ingestion.API.V1.Sources.Request.ValidateSourceID",
+    "Algolia.Ingestion.API.V1.Sources.Search.Request.Create",
+    "Algolia.Ingestion.API.V1.Sources.Validate.Request.Create",
+    "Algolia.Ingestion.API.V1.Sources.Validate.Request.Create.TypeValue",
+    "Algolia.Ingestion.API.V1.Tasks.Reply.List",
+    "Algolia.Ingestion.API.V1.Tasks.Request.Create",
+    "Algolia.Ingestion.API.V1.Tasks.Request.Create.Action",
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.Action",
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Tasks.Request.ListQuery.TriggerType",
+    "Algolia.Ingestion.API.V1.Tasks.Request.Run",
+    "Algolia.Ingestion.API.V1.Tasks.Request.Update",
+    "Algolia.Ingestion.API.V1.Tasks.Search.Request.Create",
+    "Algolia.Ingestion.API.V1.Transformations.Reply.List",
+    "Algolia.Ingestion.API.V1.Transformations.Request.Create",
+    "Algolia.Ingestion.API.V1.Transformations.Request.Create.TypeValue",
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery",
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V1.Transformations.Request.ListQuery.TypeValue",
+    "Algolia.Ingestion.API.V1.Transformations.Request.Replace",
+    "Algolia.Ingestion.API.V1.Transformations.Request.Replace.TypeValue",
+    "Algolia.Ingestion.API.V1.Transformations.Request.TryTransformationID",
+    "Algolia.Ingestion.API.V1.Transformations.Request.TryTransformationID.TypeValue",
+    "Algolia.Ingestion.API.V1.Transformations.Search.Request.Create",
+    "Algolia.Ingestion.API.V1.Transformations.Try.Request.Create",
+    "Algolia.Ingestion.API.V1.Transformations.Try.Request.Create.TypeValue",
+    "Algolia.Ingestion.API.V2.Tasks.Reply.List",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Create",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Create.Action",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Create.SubscriptionAction",
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery",
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.Action",
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.Order",
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.Sort",
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.SourceType",
+    "Algolia.Ingestion.API.V2.Tasks.Request.ListQuery.TriggerType",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Push",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Push.Action",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Push.Records",
+    "Algolia.Ingestion.API.V2.Tasks.Request.PushQuery",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Replace",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Replace.Action",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Replace.SubscriptionAction",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Run",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Update",
+    "Algolia.Ingestion.API.V2.Tasks.Request.Update.SubscriptionAction",
+    "Algolia.Ingestion.API.V2.Tasks.Search.Request.Create",
+    "Algolia.Ingestion.Authentication.Platform",
+    "Algolia.Ingestion.Authentication.TypeValue",
+    "Algolia.Ingestion.AuthenticationCreate.Platform",
+    "Algolia.Ingestion.AuthenticationCreate.TypeValue",
+    "Algolia.Ingestion.Destination.TypeValue",
+    "Algolia.Ingestion.DestinationInput.RecordType",
+    "Algolia.Ingestion.DestinationUpdateInput.RecordType",
+    "Algolia.Ingestion.DockerStreams.SyncMode",
+    "Algolia.Ingestion.Event.Status",
+    "Algolia.Ingestion.Event.TypeValue",
+    "Algolia.Ingestion.MappingInput.Format",
+    "Algolia.Ingestion.Notifications.Email",
+    "Algolia.Ingestion.OnDemandTrigger.TypeValue",
+    "Algolia.Ingestion.OnDemandTriggerInput.TypeValue",
+    "Algolia.Ingestion.PlatformWithNoneForm.Any",
+    "Algolia.Ingestion.Run.Outcome",
+    "Algolia.Ingestion.Run.Progress",
+    "Algolia.Ingestion.Run.ReasonCode",
+    "Algolia.Ingestion.Run.Status",
+    "Algolia.Ingestion.Run.TypeValue",
+    "Algolia.Ingestion.ScheduleTrigger.TypeValue",
+    "Algolia.Ingestion.ScheduleTriggerInput.TypeValue",
+    "Algolia.Ingestion.Source.TypeValue",
+    "Algolia.Ingestion.SourceBigQuery.DataType",
+    "Algolia.Ingestion.SourceCSV.Mapping",
+    "Algolia.Ingestion.SourceCSV.Method",
+    "Algolia.Ingestion.SourceJSON.Method",
+    "Algolia.Ingestion.StreamingTrigger.TypeValue",
+    "Algolia.Ingestion.SubscriptionTrigger.TypeValue",
+    "Algolia.Ingestion.Task.Action",
+    "Algolia.Ingestion.Task.SubscriptionAction",
+    "Algolia.Ingestion.TaskV1.Action",
+    "Algolia.Ingestion.Transformation.TypeValue",
+    "Algolia.Ingestion.TransformationTryResponse.Error"
+  ],
+  "operations": {
+    "DELETE /1/authentications/{authenticationID}": "v1.authentications.delete(authenticationId:)",
+    "DELETE /1/destinations/{destinationID}": "v1.destinations.delete(destinationId:)",
+    "DELETE /1/sources/{sourceID}": "v1.sources.delete(sourceId:)",
+    "DELETE /1/tasks/{taskID}": "v1.tasks.delete(taskId:)",
+    "DELETE /1/transformations/{transformationID}": "v1.transformations.delete(transformationId:)",
+    "DELETE /2/tasks/{taskID}": "v2.tasks.delete(taskId:)",
+    "GET /1/authentications": "v1.authentications.list(_:)",
+    "GET /1/authentications/{authenticationID}": "v1.authentications.get(authenticationId:)",
+    "GET /1/destinations": "v1.destinations.list(_:)",
+    "GET /1/destinations/{destinationID}": "v1.destinations.get(destinationId:)",
+    "GET /1/runs": "v1.runs.list(_:)",
+    "GET /1/runs/{runID}": "v1.runs.get(runId:)",
+    "GET /1/runs/{runID}/events": "v1.runs.events.list(runId:_:)",
+    "GET /1/runs/{runID}/events/{eventID}": "v1.runs.events.get(runId:eventId:)",
+    "GET /1/sources": "v1.sources.list(_:)",
+    "GET /1/sources/{sourceID}": "v1.sources.get(sourceId:)",
+    "GET /1/tasks": "v1.tasks.list(_:)",
+    "GET /1/tasks/{taskID}": "v1.tasks.get(taskId:)",
+    "GET /1/transformations": "v1.transformations.list(_:)",
+    "GET /1/transformations/{transformationID}": "v1.transformations.get(transformationId:)",
+    "GET /2/tasks": "v2.tasks.list(_:)",
+    "GET /2/tasks/{taskID}": "v2.tasks.get(taskId:)",
+    "PATCH /1/authentications/{authenticationID}": "v1.authentications.update(authenticationId:_:)",
+    "PATCH /1/destinations/{destinationID}": "v1.destinations.update(destinationId:_:)",
+    "PATCH /1/sources/{sourceID}": "v1.sources.update(sourceId:_:)",
+    "PATCH /1/tasks/{taskID}": "v1.tasks.update(taskId:_:)",
+    "PATCH /2/tasks/{taskID}": "v2.tasks.update(taskId:_:)",
+    "POST /1/authentications": "v1.authentications.create(_:)",
+    "POST /1/authentications/search": "v1.authentications.search.create(_:)",
+    "POST /1/destinations": "v1.destinations.create(_:)",
+    "POST /1/destinations/search": "v1.destinations.search.create(_:)",
+    "POST /1/push/{indexName}": "v1.push.create(indexName:_:_:)",
+    "POST /1/sources": "v1.sources.create(_:)",
+    "POST /1/sources/search": "v1.sources.search.create(_:)",
+    "POST /1/sources/validate": "v1.sources.validate.create(_:)",
+    "POST /1/sources/{sourceID}/discover": "v1.sources.discover(sourceId:)",
+    "POST /1/sources/{sourceID}/run": "v1.sources.run(sourceId:_:)",
+    "POST /1/sources/{sourceID}/validate": "v1.sources.validateSourceID(sourceId:_:)",
+    "POST /1/tasks": "v1.tasks.create(_:)",
+    "POST /1/tasks/search": "v1.tasks.search.create(_:)",
+    "POST /1/tasks/{taskID}/run": "v1.tasks.run(taskId:_:)",
+    "POST /1/transformations": "v1.transformations.create(_:)",
+    "POST /1/transformations/search": "v1.transformations.search.create(_:)",
+    "POST /1/transformations/try": "v1.transformations.try.create(_:)",
+    "POST /1/transformations/{transformationID}/try": "v1.transformations.tryTransformationID(transformationId:_:)",
+    "POST /2/tasks": "v2.tasks.create(_:)",
+    "POST /2/tasks/search": "v2.tasks.search.create(_:)",
+    "POST /2/tasks/{taskID}/push": "v2.tasks.push(taskId:_:_:)",
+    "POST /2/tasks/{taskID}/run": "v2.tasks.run(taskId:_:)",
+    "PUT /1/tasks/{taskID}/disable": "v1.tasks.disable.replace(taskId:)",
+    "PUT /1/tasks/{taskID}/enable": "v1.tasks.enable.replace(taskId:)",
+    "PUT /1/transformations/{transformationID}": "v1.transformations.replace(transformationId:_:)",
+    "PUT /2/tasks/{taskID}": "v2.tasks.replace(taskId:_:)",
+    "PUT /2/tasks/{taskID}/disable": "v2.tasks.disable.replace(taskId:)",
+    "PUT /2/tasks/{taskID}/enable": "v2.tasks.enable.replace(taskId:)"
+  },
+  "types": {
+    "AuthAPIKey": "AuthAPIKey",
+    "AuthAPIKeyPartial": "AuthAPIKeyPartial",
+    "AuthAlgolia": "AuthAlgolia",
+    "AuthAlgoliaInsights": "AuthAlgoliaInsights",
+    "AuthAlgoliaInsightsPartial": "AuthAlgoliaInsightsPartial",
+    "AuthAlgoliaPartial": "AuthAlgoliaPartial",
+    "AuthBasic": "AuthBasic",
+    "AuthBasicPartial": "AuthBasicPartial",
+    "AuthGoogleServiceAccount": "AuthGoogleServiceAccount",
+    "AuthGoogleServiceAccountPartial": "AuthGoogleServiceAccountPartial",
+    "AuthInput": "AuthInput",
+    "AuthInputPartial": "AuthInputPartial",
+    "AuthOAuth": "AuthOAuth",
+    "AuthOAuthPartial": "AuthOAuthPartial",
+    "Authentication": "Authentication",
+    "AuthenticationCreate": "AuthenticationCreate",
+    "AuthenticationCreateResponse": "AuthenticationCreateResponse",
+    "AuthenticationUpdateResponse": "AuthenticationUpdateResponse",
+    "BigCommerceChannel": "BigCommerceChannel",
+    "BigCommerceMetafield": "BigCommerceMetafield",
+    "CommercetoolsCustomFields": "CommercetoolsCustomFields",
+    "DeleteResponse": "DeleteResponse",
+    "Destination": "Destination",
+    "DestinationCreateResponse": "DestinationCreateResponse",
+    "DestinationInput": "DestinationInput",
+    "DestinationUpdateInput": "DestinationUpdateInput",
+    "DestinationUpdateResponse": "DestinationUpdateResponse",
+    "DockerStreams": "DockerStreams",
+    "DockerStreamsInput": "DockerStreamsInput",
+    "Event": "Event",
+    "MappingFieldDirective": "MappingFieldDirective",
+    "MappingInput": "MappingInput",
+    "MappingKitAction": "MappingKitAction",
+    "Notifications": "Notifications",
+    "OnDemandTrigger": "OnDemandTrigger",
+    "OnDemandTriggerInput": "OnDemandTriggerInput",
+    "Pagination": "Pagination",
+    "Policies": "Policies",
+    "Run": "Run",
+    "RunListResponse": "RunListResponse",
+    "RunResponse": "RunResponse",
+    "ScheduleTrigger": "ScheduleTrigger",
+    "ScheduleTriggerInput": "ScheduleTriggerInput",
+    "ShopifyInput": "ShopifyInput",
+    "ShopifyMarket": "ShopifyMarket",
+    "ShopifyMetafield": "ShopifyMetafield",
+    "Source": "Source",
+    "SourceAlgoliaIndex": "SourceAlgoliaIndex",
+    "SourceBigCommerce": "SourceBigCommerce",
+    "SourceBigQuery": "SourceBigQuery",
+    "SourceCSV": "SourceCSV",
+    "SourceCommercetools": "SourceCommercetools",
+    "SourceCreateResponse": "SourceCreateResponse",
+    "SourceDocker": "SourceDocker",
+    "SourceGA4BigQueryExport": "SourceGA4BigQueryExport",
+    "SourceInput": "SourceInput",
+    "SourceJSON": "SourceJSON",
+    "SourceShopify": "SourceShopify",
+    "SourceUpdateAlgoliaIndex": "SourceUpdateAlgoliaIndex",
+    "SourceUpdateCommercetools": "SourceUpdateCommercetools",
+    "SourceUpdateDocker": "SourceUpdateDocker",
+    "SourceUpdateInput": "SourceUpdateInput",
+    "SourceUpdateResponse": "SourceUpdateResponse",
+    "SourceUpdateShopify": "SourceUpdateShopify",
+    "StreamingInput": "StreamingInput",
+    "StreamingTrigger": "StreamingTrigger",
+    "SubscriptionTrigger": "SubscriptionTrigger",
+    "Task": "Task",
+    "TaskCreateResponse": "TaskCreateResponse",
+    "TaskCreateTrigger": "TaskCreateTrigger",
+    "TaskInput": "TaskInput",
+    "TaskUpdateResponse": "TaskUpdateResponse",
+    "TaskV1": "TaskV1",
+    "Transformation": "Transformation",
+    "TransformationCode": "TransformationCode",
+    "TransformationCreateResponse": "TransformationCreateResponse",
+    "TransformationInput": "TransformationInput",
+    "TransformationNoCode": "TransformationNoCode",
+    "TransformationTryResponse": "TransformationTryResponse",
+    "TransformationUpdateResponse": "TransformationUpdateResponse",
+    "Trigger": "Trigger",
+    "TriggerUpdateInput": "TriggerUpdateInput",
+    "WatchResponse": "WatchResponse",
+    "Window": "Window",
+    "platformWithNone (Form)": "PlatformWithNoneForm"
+  }
+}

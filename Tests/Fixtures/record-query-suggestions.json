@@ -1,0 +1,45 @@
+{
+  "calls": {
+    "DELETE /1/configs/{indexName}": "v1.configs(_:).delete",
+    "GET /1/configs": "v1.configs.list",
+    "GET /1/configs/{indexName}": "v1.configs(_:).get",
+    "GET /1/configs/{indexName}/status": "v1.configs(_:).status.get",
+    "GET /1/logs/{indexName}": "v1.logs(_:).get",
+    "POST /1/configs": "v1.configs.create",
+    "PUT /1/configs/{indexName}": "v1.configs(_:).replace"
+  },
+  "cases": {
+    "Algolia.Query.Suggestions.API.V1.Logs.Reply.Get.Level": {
+      "ERROR": "error",
+      "INFO": "info",
+      "SKIP": "skip"
+    },
+    "Algolia.Query.Suggestions.Languages": {
+      "boolean": "flag",
+      "string[]": "list"
+    }
+  },
+  "nested": [
+    "Algolia.Query.Suggestions.API.V1.Configs.Request.Create",
+    "Algolia.Query.Suggestions.API.V1.Configs.Request.Replace",
+    "Algolia.Query.Suggestions.API.V1.Configs.Status.Reply.Get",
+    "Algolia.Query.Suggestions.API.V1.Logs.Reply.Get",
+    "Algolia.Query.Suggestions.API.V1.Logs.Reply.Get.Level"
+  ],
+  "operations": {
+    "DELETE /1/configs/{indexName}": "v1.configs.delete(indexName:)",
+    "GET /1/configs": "v1.configs.list()",
+    "GET /1/configs/{indexName}": "v1.configs.get(indexName:)",
+    "GET /1/configs/{indexName}/status": "v1.configs.status.get(indexName:)",
+    "GET /1/logs/{indexName}": "v1.logs.get(indexName:)",
+    "POST /1/configs": "v1.configs.create(_:)",
+    "PUT /1/configs/{indexName}": "v1.configs.replace(indexName:_:)"
+  },
+  "types": {
+    "BaseResponse": "BaseResponse",
+    "ConfigurationResponse": "ConfigurationResponse",
+    "Facet": "Facet",
+    "Languages": "Languages",
+    "SourceIndex": "SourceIndex"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "calls": {
+    "DELETE /1/profiles/{userToken}": "v1.userToken(_:).delete",
+    "GET /1/profiles/personalization/{userToken}": "v1.profiles.userToken(_:).get",
+    "GET /1/strategies/personalization": "v1.strategies.personalization.get",
+    "POST /1/strategies/personalization": "v1.strategies.personalization.update"
+  },
+  "cases": {
+    "Algolia.Personalization.EventsScoring.EventType": {
+      "click": "click",
+      "conversion": "conversion",
+      "view": "view"
+    }
+  },
+  "nested": [
+    "Algolia.Personalization.API.V1.Profiles.Personalization.Reply.Get",
+    "Algolia.Personalization.API.V1.Profiles.Personalization.Reply.GetHeaders",
+    "Algolia.Personalization.API.V1.Profiles.Personalization.Reply.GetHeaders.Values",
+    "Algolia.Personalization.API.V1.Profiles.Reply.Delete",
+    "Algolia.Personalization.API.V1.Profiles.Reply.DeleteHeaders",
+    "Algolia.Personalization.API.V1.Profiles.Reply.DeleteHeaders.Values",
+    "Algolia.Personalization.API.V1.Strategies.Personalization.Reply.GetHeaders",
+    "Algolia.Personalization.API.V1.Strategies.Personalization.Reply.GetHeaders.Values",
+    "Algolia.Personalization.API.V1.Strategies.Personalization.Reply.Update",
+    "Algolia.Personalization.API.V1.Strategies.Personalization.Request.Update",
+    "Algolia.Personalization.EventsScoring.EventType"
+  ],
+  "operations": {
+    "DELETE /1/profiles/{userToken}": "v1.profiles.delete(userToken:)",
+    "GET /1/profiles/personalization/{userToken}": "v1.profiles.personalization.get(userToken:)",
+    "GET /1/strategies/personalization": "v1.strategies.personalization.get()",
+    "POST /1/strategies/personalization": "v1.strategies.personalization.update(_:)"
+  },
+  "types": {
+    "eventsScoring": "EventsScoring",
+    "facetsScoring": "FacetsScoring",
+    "personalizationStrategyParams": "PersonalizationStrategyParams"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "calls": {
+    "GET /1/incidents": "v1.incidents.get",
+    "GET /1/incidents/{clusters}": "v1.incidents(_:).get",
+    "GET /1/indexing/{clusters}": "v1.indexing(_:).get",
+    "GET /1/infrastructure/{metric}/period/{period}": "v1.metric(_:).period(_:).get",
+    "GET /1/inventory/servers": "v1.inventory.servers.get",
+    "GET /1/latency/{clusters}": "v1.latency(_:).get",
+    "GET /1/reachability/{clusters}/probes": "v1.reachability(_:).probes.get",
+    "GET /1/status": "v1.status.get",
+    "GET /1/status/{clusters}": "v1.status(_:).get"
+  },
+  "cases": {
+    "Algolia.Monitoring.API.V1.Status.Reply.Get.Status": {
+      "degraded_performance": "degradedPerformance",
+      "major_outage": "majorOutage",
+      "operational": "operational",
+      "partial_outage": "partialOutage"
+    },
+    "Algolia.Monitoring.API.V1.Status.Reply.GetClusters.Status": {
+      "degraded_performance": "degradedPerformance",
+      "major_outage": "majorOutage",
+      "operational": "operational",
+      "partial_outage": "partialOutage"
+    },
+    "Algolia.Monitoring.Incident.Status": {
+      "degraded_performance": "degradedPerformance",
+      "major_outage": "majorOutage",
+      "operational": "operational",
+      "partial_outage": "partialOutage"
+    },
+    "Algolia.Monitoring.Server.Region": {
+      "au": "au",
+      "br": "br",
+      "ca": "ca",
+      "de": "de",
+      "eu": "eu",
+      "hk": "hk",
+      "in": "in",
+      "jp": "jp",
+      "sg": "sg",
+      "uae": "uae",
+      "uk": "uk",
+      "usc": "usc",
+      "use": "use",
+      "usw": "usw",
+      "za": "za"
+    }
+  },
+  "nested": [
+    "Algolia.Monitoring.API.V1.Incidents.Reply.Get",
+    "Algolia.Monitoring.API.V1.Incidents.Reply.Get.Incidents",
+    "Algolia.Monitoring.API.V1.Incidents.Reply.GetClusters",
+    "Algolia.Monitoring.API.V1.Incidents.Reply.GetClusters.Incidents",
+    "Algolia.Monitoring.API.V1.Indexing.Reply.Get",
+    "Algolia.Monitoring.API.V1.Indexing.Reply.Get.Metrics",
+    "Algolia.Monitoring.API.V1.Infrastructure.Period.Reply.Get",
+    "Algolia.Monitoring.API.V1.Infrastructure.Period.Reply.Get.Metrics",
+    "Algolia.Monitoring.API.V1.Inventory.Servers.Reply.Get",
+    "Algolia.Monitoring.API.V1.Latency.Reply.Get",
+    "Algolia.Monitoring.API.V1.Latency.Reply.Get.Metrics",
+    "Algolia.Monitoring.API.V1.Latency.Reply.Get.Metrics.Latency",
+    "Algolia.Monitoring.API.V1.Status.Reply.Get",
+    "Algolia.Monitoring.API.V1.Status.Reply.Get.Status",
+    "Algolia.Monitoring.API.V1.Status.Reply.GetClusters",
+    "Algolia.Monitoring.API.V1.Status.Reply.GetClusters.Status",
+    "Algolia.Monitoring.Incident.Status",
+    "Algolia.Monitoring.Server.Region"
+  ],
+  "operations": {
+    "GET /1/incidents": "v1.incidents.get()",
+    "GET /1/incidents/{clusters}": "v1.incidents.get(clusters:)",
+    "GET /1/indexing/{clusters}": "v1.indexing.get(clusters:)",
+    "GET /1/infrastructure/{metric}/period/{period}": "v1.infrastructure.period.get(metric:period:)",
+    "GET /1/inventory/servers": "v1.inventory.servers.get()",
+    "GET /1/latency/{clusters}": "v1.latency.get(clusters:)",
+    "GET /1/reachability/{clusters}/probes": "v1.reachability.probes.get(clusters:)",
+    "GET /1/status": "v1.status.get()",
+    "GET /1/status/{clusters}": "v1.status.get(clusters:)"
+  },
+  "types": {
+    "Incident": "Incident",
+    "ProbesMetric": "ProbesMetric",
+    "Server": "Server"
+  }
+}

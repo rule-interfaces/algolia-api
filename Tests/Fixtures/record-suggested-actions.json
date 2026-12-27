@@ -1,0 +1,124 @@
+{
+  "calls": {
+    "DELETE /2/goals/{goalID}": "v2.goal(_:).delete",
+    "GET /2/goals": "v2.goals.list",
+    "GET /2/goals/{goalID}": "v2.goal(_:).get",
+    "GET /2/goals/{goalID}/suggestions": "v2.goal(_:).suggestions.list",
+    "GET /2/suggested-actions": "v2.suggestedActions.list",
+    "GET /2/suggested-actions/{suggestionID}": "v2.suggestion(_:).get",
+    "PATCH /2/goals/{goalID}": "v2.goal(_:).update",
+    "POST /2/goals": "v2.goals.create",
+    "POST /2/suggested-actions": "v2.suggestedActions.create",
+    "POST /2/suggested-actions/{suggestionID}:dismiss": "v2.suggestion(_:).dismiss",
+    "POST /2/suggested-actions/{suggestionID}:undoDismiss": "v2.suggestion(_:).undoDismiss",
+    "PUT /2/goals/{goalID}/suggestions": "v2.goal(_:).suggestions.replace"
+  },
+  "cases": {
+    "Algolia.Suggested.Actions.API.V2.SuggestedActions.Request.Create.TypeValue": {
+      "ACTIVATE_ADVANCED_PERSONALIZATION": "activateAdvancedPersonalization",
+      "ACTIVATE_DYNAMIC_RE_RANKING": "activateDynamicReRanking",
+      "ACTIVATE_NEURAL_SEARCH": "activateNeuralSearch",
+      "ACTIVATE_PERSONALIZATION": "activatePersonalization",
+      "SUGGESTION_TYPE_UNSPECIFIED": "suggestionTypeUnspecified",
+      "UPDATE_INDEX_SETTINGS": "updateIndexSettings"
+    },
+    "Algolia.Suggested.Actions.Completion.Source": {
+      "ASSIST": "assist",
+      "AUTOPILOT": "autopilot",
+      "DASHBOARD": "dashboard",
+      "OBSERVER": "observer",
+      "SOURCE_UNSPECIFIED": "sourceUnspecified"
+    },
+    "Algolia.Suggested.Actions.Creation.Source": {
+      "ASSIST": "assist",
+      "AUTOPILOT": "autopilot",
+      "DASHBOARD": "dashboard",
+      "OBSERVER": "observer",
+      "SOURCE_UNSPECIFIED": "sourceUnspecified"
+    },
+    "Algolia.Suggested.Actions.EvidenceSource.Kind": {
+      "EVIDENCE_SOURCE_KIND_UNSPECIFIED": "evidenceSourceKindUnspecified",
+      "FEATURE_FIT": "featureFit",
+      "FEATURE_QUALIFIER": "featureQualifier",
+      "OFFLINE_EVALUATION": "offlineEvaluation"
+    },
+    "Algolia.Suggested.Actions.Goal.Kind": {
+      "GOAL_KIND_INCREASE_CVR": "goalKindIncreaseCvr",
+      "GOAL_KIND_REDUCE_NO_RESULTS_RATE": "goalKindReduceNoResultsRate",
+      "GOAL_KIND_USER": "goalKindUser"
+    },
+    "Algolia.Suggested.Actions.Goal.Status": {
+      "GOAL_STATUS_ACTIVE": "goalStatusActive",
+      "GOAL_STATUS_DELETED": "goalStatusDeleted"
+    },
+    "Algolia.Suggested.Actions.Goal.SuggestionsGenerationStatus": {
+      "GENERATION_STATUS_FAILED": "generationStatusFailed",
+      "GENERATION_STATUS_PENDING": "generationStatusPending",
+      "GENERATION_STATUS_SUCCEEDED": "generationStatusSucceeded"
+    },
+    "Algolia.Suggested.Actions.Suggestion.State": {
+      "ACTIVE": "active",
+      "COMPLETED": "completed",
+      "EXPIRED": "expired",
+      "SUGGESTION_STATE_UNSPECIFIED": "suggestionStateUnspecified",
+      "WITHDRAWN": "withdrawn"
+    },
+    "Algolia.Suggested.Actions.Suggestion.TypeValue": {
+      "ACTIVATE_ADVANCED_PERSONALIZATION": "activateAdvancedPersonalization",
+      "ACTIVATE_DYNAMIC_RE_RANKING": "activateDynamicReRanking",
+      "ACTIVATE_NEURAL_SEARCH": "activateNeuralSearch",
+      "ACTIVATE_PERSONALIZATION": "activatePersonalization",
+      "SUGGESTION_TYPE_UNSPECIFIED": "suggestionTypeUnspecified",
+      "UPDATE_INDEX_SETTINGS": "updateIndexSettings"
+    }
+  },
+  "nested": [
+    "Algolia.Suggested.Actions.API.V2.Goals.Request.Create",
+    "Algolia.Suggested.Actions.API.V2.Goals.Request.ListQuery",
+    "Algolia.Suggested.Actions.API.V2.Goals.Request.Update",
+    "Algolia.Suggested.Actions.API.V2.Goals.Suggestions.Request.Replace",
+    "Algolia.Suggested.Actions.API.V2.SuggestedActions.Request.Create",
+    "Algolia.Suggested.Actions.API.V2.SuggestedActions.Request.Create.TypeValue",
+    "Algolia.Suggested.Actions.API.V2.SuggestedActions.Request.Dismiss",
+    "Algolia.Suggested.Actions.API.V2.SuggestedActions.Request.ListQuery",
+    "Algolia.Suggested.Actions.API.V2.SuggestedActions.Request.UndoDismiss",
+    "Algolia.Suggested.Actions.Completion.Source",
+    "Algolia.Suggested.Actions.Creation.Source",
+    "Algolia.Suggested.Actions.EvidenceSource.Kind",
+    "Algolia.Suggested.Actions.Goal.Kind",
+    "Algolia.Suggested.Actions.Goal.Status",
+    "Algolia.Suggested.Actions.Goal.SuggestionsGenerationStatus",
+    "Algolia.Suggested.Actions.Suggestion.State",
+    "Algolia.Suggested.Actions.Suggestion.TypeValue"
+  ],
+  "operations": {
+    "DELETE /2/goals/{goalID}": "v2.goals.delete(goalId:)",
+    "GET /2/goals": "v2.goals.list(_:)",
+    "GET /2/goals/{goalID}": "v2.goals.get(goalId:)",
+    "GET /2/goals/{goalID}/suggestions": "v2.goals.suggestions.list(goalId:)",
+    "GET /2/suggested-actions": "v2.suggestedActions.list(_:)",
+    "GET /2/suggested-actions/{suggestionID}": "v2.suggestedActions.get(suggestionId:)",
+    "PATCH /2/goals/{goalID}": "v2.goals.update(goalId:_:)",
+    "POST /2/goals": "v2.goals.create(_:)",
+    "POST /2/suggested-actions": "v2.suggestedActions.create(_:)",
+    "POST /2/suggested-actions/{suggestionID}:dismiss": "v2.suggestedActions.dismiss(suggestionId:_:)",
+    "POST /2/suggested-actions/{suggestionID}:undoDismiss": "v2.suggestedActions.undoDismiss(suggestionId:_:)",
+    "PUT /2/goals/{goalID}/suggestions": "v2.goals.suggestions.replace(goalId:_:)"
+  },
+  "types": {
+    "Completion": "Completion",
+    "Creation": "Creation",
+    "EvidenceSource": "EvidenceSource",
+    "Goal": "Goal",
+    "GuidedAction": "GuidedAction",
+    "GuidedActionSequence": "GuidedActionSequence",
+    "ListGoalsResponse": "ListGoalsResponse",
+    "ListSuggestionsResponse": "ListSuggestionsResponse",
+    "OpenDashboardPageAction": "OpenDashboardPageAction",
+    "Provenance": "Provenance",
+    "ReplaceGoalSuggestionsResponse": "ReplaceGoalSuggestionsResponse",
+    "Suggestion": "Suggestion",
+    "SuggestionOption": "SuggestionOption",
+    "Target": "Target"
+  }
+}

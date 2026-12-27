@@ -1,0 +1,39 @@
+{
+  "namespace": "Algolia.Agent.Studio",
+  "module": "Algolia Agent Studio",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    },
+    "components": {
+      "schemas": {
+        "CompletionEvent": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    }
+  },
+  "streams": {
+    "POST /1/agents/{agentId}/completions": {
+      "kind": "events",
+      "part": "CompletionEvent"
+    }
+  },
+  "steps": {
+    "/1": "v1",
+    "/1/agents/{agentId}": "agent",
+    "/1/agents/{agentId}/allowed-domains/{domainId}": "domain",
+    "/1/agents/{agentId}/conversations/{conversationId}": "conversation",
+    "/1/providers/{providerId}": "provider",
+    "/1/secret-keys/{secretKeyId}": "secretKey"
+  },
+  "operations": {
+    "GET /1/agents": "list",
+    "GET /1/agents/{agentId}/allowed-domains": "list",
+    "GET /1/agents/{agentId}/conversations": "list",
+    "GET /1/providers": "list",
+    "GET /1/secret-keys": "list"
+  }
+}

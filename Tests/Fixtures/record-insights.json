@@ -1,0 +1,134 @@
+{
+  "calls": {
+    "DELETE /1/usertokens/{userToken}": "v1.userToken(_:).delete",
+    "POST /1/events": "v1.events.create"
+  },
+  "cases": {
+    "Algolia.Insights.AddedToCartObjectIDs.EventSubtype": {
+      "addToCart": "addToCart"
+    },
+    "Algolia.Insights.AddedToCartObjectIDs.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.AddedToCartObjectIDsAfterSearch.EventSubtype": {
+      "addToCart": "addToCart"
+    },
+    "Algolia.Insights.AddedToCartObjectIDsAfterSearch.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.ClickedFilters.EventType": {
+      "click": "click"
+    },
+    "Algolia.Insights.ClickedObjectIDs.EventType": {
+      "click": "click"
+    },
+    "Algolia.Insights.ClickedObjectIDsAfterSearch.EventType": {
+      "click": "click"
+    },
+    "Algolia.Insights.ConvertedFilters.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.ConvertedObjectIDs.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.ConvertedObjectIDsAfterSearch.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.Discount": {
+      "number": "number",
+      "string": "text"
+    },
+    "Algolia.Insights.EventsItems": {
+      "AddedToCartObjectIDs": "addedToCartObjectIds",
+      "AddedToCartObjectIDsAfterSearch": "addedToCartObjectIdsAfterSearch",
+      "ClickedFilters": "clickedFilters",
+      "ClickedObjectIDs": "clickedObjectIds",
+      "ClickedObjectIDsAfterSearch": "clickedObjectIdsAfterSearch",
+      "ConvertedFilters": "convertedFilters",
+      "ConvertedObjectIDs": "convertedObjectIds",
+      "ConvertedObjectIDsAfterSearch": "convertedObjectIdsAfterSearch",
+      "Instantsearch": "instantsearch",
+      "PurchasedObjectIDs": "purchasedObjectIds",
+      "PurchasedObjectIDsAfterSearch": "purchasedObjectIdsAfterSearch",
+      "ViewedFilters": "viewedFilters",
+      "ViewedObjectIDs": "viewedObjectIds"
+    },
+    "Algolia.Insights.Instantsearch.EventType": {
+      "instantsearch": "instantsearch"
+    },
+    "Algolia.Insights.Price": {
+      "number": "number",
+      "string": "text"
+    },
+    "Algolia.Insights.PurchasedObjectIDs.EventSubtype": {
+      "purchase": "purchase"
+    },
+    "Algolia.Insights.PurchasedObjectIDs.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.PurchasedObjectIDsAfterSearch.EventSubtype": {
+      "purchase": "purchase"
+    },
+    "Algolia.Insights.PurchasedObjectIDsAfterSearch.EventType": {
+      "conversion": "conversion"
+    },
+    "Algolia.Insights.Value": {
+      "number": "number",
+      "string": "text"
+    },
+    "Algolia.Insights.ViewedFilters.EventType": {
+      "view": "view"
+    },
+    "Algolia.Insights.ViewedObjectIDs.EventType": {
+      "view": "view"
+    }
+  },
+  "nested": [
+    "Algolia.Insights.API.V1.Events.Request.Create",
+    "Algolia.Insights.API.V1.Usertokens.Reply.DeleteHeaders",
+    "Algolia.Insights.API.V1.Usertokens.Reply.DeleteHeaders.Values",
+    "Algolia.Insights.AddedToCartObjectIDs.EventSubtype",
+    "Algolia.Insights.AddedToCartObjectIDs.EventType",
+    "Algolia.Insights.AddedToCartObjectIDsAfterSearch.EventSubtype",
+    "Algolia.Insights.AddedToCartObjectIDsAfterSearch.EventType",
+    "Algolia.Insights.ClickedFilters.EventType",
+    "Algolia.Insights.ClickedObjectIDs.EventType",
+    "Algolia.Insights.ClickedObjectIDsAfterSearch.EventType",
+    "Algolia.Insights.ConvertedFilters.EventType",
+    "Algolia.Insights.ConvertedObjectIDs.EventType",
+    "Algolia.Insights.ConvertedObjectIDsAfterSearch.EventType",
+    "Algolia.Insights.Instantsearch.EventType",
+    "Algolia.Insights.PurchasedObjectIDs.EventSubtype",
+    "Algolia.Insights.PurchasedObjectIDs.EventType",
+    "Algolia.Insights.PurchasedObjectIDsAfterSearch.EventSubtype",
+    "Algolia.Insights.PurchasedObjectIDsAfterSearch.EventType",
+    "Algolia.Insights.ViewedFilters.EventType",
+    "Algolia.Insights.ViewedObjectIDs.EventType"
+  ],
+  "operations": {
+    "DELETE /1/usertokens/{userToken}": "v1.usertokens.delete(userToken:)",
+    "POST /1/events": "v1.events.create(_:)"
+  },
+  "types": {
+    "AddedToCartObjectIDs": "AddedToCartObjectIDs",
+    "AddedToCartObjectIDsAfterSearch": "AddedToCartObjectIDsAfterSearch",
+    "ClickedFilters": "ClickedFilters",
+    "ClickedObjectIDs": "ClickedObjectIDs",
+    "ClickedObjectIDsAfterSearch": "ClickedObjectIDsAfterSearch",
+    "ConvertedFilters": "ConvertedFilters",
+    "ConvertedObjectIDs": "ConvertedObjectIDs",
+    "ConvertedObjectIDsAfterSearch": "ConvertedObjectIDsAfterSearch",
+    "EventsItems": "EventsItems",
+    "EventsResponse": "EventsResponse",
+    "Instantsearch": "Instantsearch",
+    "PurchasedObjectIDs": "PurchasedObjectIDs",
+    "PurchasedObjectIDsAfterSearch": "PurchasedObjectIDsAfterSearch",
+    "ViewedFilters": "ViewedFilters",
+    "ViewedObjectIDs": "ViewedObjectIDs",
+    "discount": "Discount",
+    "objectData": "ObjectData",
+    "objectDataAfterSearch": "ObjectDataAfterSearch",
+    "price": "Price",
+    "value": "Value"
+  }
+}

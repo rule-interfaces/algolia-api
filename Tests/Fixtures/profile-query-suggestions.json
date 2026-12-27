@@ -1,0 +1,13 @@
+{
+  "namespace": "Algolia.Query.Suggestions",
+  "module": "Algolia Query Suggestions",
+  "corrections": {
+    "paths": {
+      "/{path}": null,
+      "/setClientApiKey": null
+    }
+  },
+  "steps": {
+    "/1": "v1"
+  }
+}
