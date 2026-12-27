@@ -43,7 +43,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.List: HTTP.Operation {
     public static var route: HTTP.Route<Input> {
         .get
         "3/abtests"
-        HTTP.Query.form(AlgoliaAnalyticsContracts.API.V3.Abtests.Request.ListQuery.self).atLeast(1, "methods") { $0.methods?.elements.count }
+        HTTP.Query.form(AlgoliaAnalyticsContracts.API.V3.Abtests.Request.ListQuery.self).minimum(1, "methods") { $0.methods?.elements.count }
     }
 
     public static var reply:
@@ -89,7 +89,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Get: HTTP.Operation {
         .get
         "3/abtests"
         \.id
-        HTTP.Query.form(AlgoliaAnalyticsContracts.API.V3.Abtests.Request.GetQuery.self).atLeast(1, "methods") { $0.methods?.elements.count }
+        HTTP.Query.form(AlgoliaAnalyticsContracts.API.V3.Abtests.Request.GetQuery.self).minimum(1, "methods") { $0.methods?.elements.count }
     }
 
     public static var reply:

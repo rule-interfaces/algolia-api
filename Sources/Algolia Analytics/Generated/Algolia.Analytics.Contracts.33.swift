@@ -33,7 +33,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Timeseries.Get: HTTP.Operatio
         "3/abtests"
         \.id
         "timeseries"
-        HTTP.Query.form(AlgoliaAnalyticsContracts.API.V3.Abtests.Timeseries.Request.GetQuery.self).atLeast(1, "methods") { $0.methods?.elements.count }
+        HTTP.Query.form(AlgoliaAnalyticsContracts.API.V3.Abtests.Timeseries.Request.GetQuery.self).minimum(1, "methods") { $0.methods?.elements.count }
     }
 
     public static var reply:
