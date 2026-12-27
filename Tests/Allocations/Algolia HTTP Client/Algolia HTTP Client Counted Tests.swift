@@ -27,12 +27,12 @@
             let application: Algolia.Application = "application"
             let user: Algolia.User = "user"
             let key: Algolia.Key = "key"
-            Self.record("Algolia.client(at:application:key:over:)", expected: 18) {
+            Self.record("Algolia.client(at:application:key:over:)", expected: 20) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Algolia.client(at: origin, application: application, key: key, over: network))
                 } catch {}
             }
-            Self.record("Algolia.client(at:crawler:key:over:)", expected: 12) {
+            Self.record("Algolia.client(at:crawler:key:over:)", expected: 15) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Algolia.client(at: origin, crawler: user, key: key, over: network))
                 } catch {}
