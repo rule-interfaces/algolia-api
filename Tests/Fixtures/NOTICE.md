@@ -1,11 +1,13 @@
 # Notice
 
 The fifteen `*.yml` files in this folder are Algolia's description of its API, copied from
-https://github.com/algolia/api-clients-automation at commit `6dec50763614` (committed 16 December 2026), where they
-stand in the folder `specs/bundled` under the same names. They were copied on 27 December 2026. They are unchanged.
+https://github.com/algolia/api-clients-automation, where they stand in the folder `specs/bundled` on `main` under the
+same names. The weekly update (`.github/workflows/update.yml`) copies them again, from the addresses in `source.json`, so the history
+of each file says when its copy was made. They are unchanged.
 
 They are Copyright (c) Algolia, Inc. and licensed under the MIT License, whose text stands in `LICENSE` beside them
-as it stands in that repository (`LICENSE.md`). No file states other terms. This package is not affiliated with
+as it stands in that repository (`LICENSE.md`); the update stops
+when that text changes. No file states other terms. This package is not affiliated with
 Algolia.
 
 `specs/bundled/algoliasearch.yml` is not copied: it describes the small client, and each of its operations stands in

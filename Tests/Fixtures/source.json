@@ -1,0 +1,67 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/abtesting-v3.yml",
+    "file": "Tests/Fixtures/abtesting-v3.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/abtesting.yml",
+    "file": "Tests/Fixtures/abtesting.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/advanced-personalization.yml",
+    "file": "Tests/Fixtures/advanced-personalization.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/agent-studio.yml",
+    "file": "Tests/Fixtures/agent-studio.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/analytics.yml",
+    "file": "Tests/Fixtures/analytics.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/composition.yml",
+    "file": "Tests/Fixtures/composition.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/crawler.yml",
+    "file": "Tests/Fixtures/crawler.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/ingestion.yml",
+    "file": "Tests/Fixtures/ingestion.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/insights.yml",
+    "file": "Tests/Fixtures/insights.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/monitoring.yml",
+    "file": "Tests/Fixtures/monitoring.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/personalization.yml",
+    "file": "Tests/Fixtures/personalization.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/query-suggestions.yml",
+    "file": "Tests/Fixtures/query-suggestions.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/recommend.yml",
+    "file": "Tests/Fixtures/recommend.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/search.yml",
+    "file": "Tests/Fixtures/search.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/specs/bundled/suggested-actions.yml",
+    "file": "Tests/Fixtures/suggested-actions.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/algolia/api-clients-automation/main/LICENSE.md",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]
