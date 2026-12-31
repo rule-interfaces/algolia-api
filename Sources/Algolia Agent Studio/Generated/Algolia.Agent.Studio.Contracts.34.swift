@@ -1,6 +1,6 @@
 public import Algolia_Agent_Studio_Types
 public import HTTP
-public import HTTP_Router_Stream
+public import HTTP_Router_Interface
 public import JSON
 
 extension Algolia.Agent.Studio.Path.V1 {
