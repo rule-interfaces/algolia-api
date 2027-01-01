@@ -109,7 +109,6 @@ let package = Package(
             dependencies: [
                 .target(name: "Algolia Access"),
                 .product(name: "Coder Macros", package: "coder"),
-                .product(name: "Form", package: "form"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
             ]
@@ -166,7 +165,6 @@ let package = Package(
             dependencies: [
                 .target(name: "Algolia Access"),
                 .product(name: "Coder Macros", package: "coder"),
-                .product(name: "Form", package: "form"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
             ]
