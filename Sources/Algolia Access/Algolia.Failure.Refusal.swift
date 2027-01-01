@@ -39,13 +39,13 @@ extension Algolia.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Algolia.Failure.Explanation.coder.serialize(Algolia.Failure.Explanation(code: code, message: reason), into: &text)
+            text = try Algolia.Failure.Explanation.coder.serialize(Algolia.Failure.Explanation(code: code, message: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
