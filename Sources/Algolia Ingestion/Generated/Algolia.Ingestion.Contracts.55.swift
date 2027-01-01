@@ -76,9 +76,14 @@ extension Algolia.Ingestion.Path.V2.Task {
     }
 
     public func push(
-        _ query: AlgoliaIngestionContracts.API.V2.Tasks.Request.PushQuery,
-        _ request: AlgoliaIngestionContracts.API.V2.Tasks.Request.Push
+        action: AlgoliaIngestionContracts.API.V2.Tasks.Request.Push.Action,
+        records: [AlgoliaIngestionContracts.API.V2.Tasks.Request.Push.Records],
+        watch: Bool? = nil
     ) async throws(Algolia.Ingestion.Failure) -> Algolia.Ingestion.WatchResponse {
-        try await self.contract.v2.tasks.push(taskId: self.taskId, query, request)
+        try await self.contract.v2.tasks.push(
+            taskId: self.taskId,
+            AlgoliaIngestionContracts.API.V2.Tasks.Request.PushQuery(watch: watch),
+            AlgoliaIngestionContracts.API.V2.Tasks.Request.Push(action: action, records: records)
+        )
     }
 }

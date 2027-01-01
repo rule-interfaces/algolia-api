@@ -76,7 +76,7 @@ extension AlgoliaContracts.API.V1.Compositions.Facets {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Facets.Reply {
-    public struct QueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct QueryHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

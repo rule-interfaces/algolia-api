@@ -7,6 +7,7 @@ extension Algolia {
         public var index: String
         public var params: Algolia.MainInjectionQueryParameters?
 
+        @inline(never)
         public init(index: String, params: Algolia.MainInjectionQueryParameters? = nil) {
             self.index = index
             self.params = params

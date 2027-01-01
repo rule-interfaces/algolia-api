@@ -82,7 +82,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Clicks.ClickThroughRate {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Clicks.ClickThroughRate.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -96,7 +96,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Clicks.ClickThroughRate.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Clicks.ClickThroughRate.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Get: Hashable, Sendable, JSON.Coded {
         @Named("clickCount")
         public var clickCount: Int64
@@ -147,7 +147,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Clicks.ClickThroughRate.Reply.GetHead
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Clicks.ClickThroughRate.Reply.Get {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Dates: Hashable, Sendable, JSON.Coded {
         @Named("clickCount")
         public var clickCount: Int64

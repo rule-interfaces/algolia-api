@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Query.Suggestions",
+  "description": "Tests/Fixtures/query-suggestions.yml",
   "module": "Algolia Query Suggestions",
   "corrections": {
     "paths": {

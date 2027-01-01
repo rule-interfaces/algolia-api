@@ -86,7 +86,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Searches.NoClicks {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Searches.NoClicks.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

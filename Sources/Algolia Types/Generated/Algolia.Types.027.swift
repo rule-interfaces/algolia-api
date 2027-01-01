@@ -66,6 +66,7 @@ extension Algolia {
         @Rest
         public var additional: [String: JSON]
 
+        @inline(never)
         public init(
             hits: [Algolia.Hit],
             abTestId: Int64? = nil,

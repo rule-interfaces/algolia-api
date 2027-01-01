@@ -6,6 +6,7 @@ extension Algolia {
     public struct InjectedItemRecommendSource: Hashable, Sendable, JSON.Coded {
         public var recommend: Algolia.InjectedItemRecommend
 
+        @inline(never)
         public init(recommend: Algolia.InjectedItemRecommend) {
             self.recommend = recommend
         }

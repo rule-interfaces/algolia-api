@@ -13,6 +13,7 @@ extension Algolia.Analytics.Path.V2.Abtests {
 }
 
 extension Algolia.Analytics.Path.V2.Abtests.Estimate {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
         configuration: AlgoliaAnalyticsContracts.API.V2.Abtests.Estimate.Request.Create.Configuration,
         variants: [Algolia.Analytics.AddABTestsVariantV2]
@@ -20,6 +21,7 @@ extension Algolia.Analytics.Path.V2.Abtests.Estimate {
         try await self.contract.v2.abtests.estimate.create(AlgoliaAnalyticsContracts.API.V2.Abtests.Estimate.Request.Create(configuration: configuration, variants: variants)).body
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func createReply(
         configuration: AlgoliaAnalyticsContracts.API.V2.Abtests.Estimate.Request.Create.Configuration,
         variants: [Algolia.Analytics.AddABTestsVariantV2]

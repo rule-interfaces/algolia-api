@@ -13,8 +13,10 @@ extension Algolia.Path.V1.Clusters.Mapping {
 }
 
 extension Algolia.Path.V1.Clusters.Mapping.Top {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get() async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Mapping.Top.Reply.Get { try await self.contract.v1.clusters.mapping.top.get().body }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func getReply() async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Clusters.Mapping.Top.Reply.GetHeaders, AlgoliaContracts.API.V1.Clusters.Mapping.Top.Reply.Get> {
         try await self.contract.v1.clusters.mapping.top.get()
     }

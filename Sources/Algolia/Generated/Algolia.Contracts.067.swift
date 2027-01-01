@@ -14,14 +14,18 @@ extension Algolia.Path.V1.Clusters {
 }
 
 extension Algolia.Path.V1.Clusters.User {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get() async throws(Algolia.Failure) -> Algolia.UserId { try await self.contract.v1.clusters.mapping.get(userId: self.userId).body }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func delete() async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Mapping.Reply.Delete { try await self.contract.v1.clusters.mapping.delete(userId: self.userId).body }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func getReply() async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Clusters.Mapping.Reply.GetHeaders, Algolia.UserId> {
         try await self.contract.v1.clusters.mapping.get(userId: self.userId)
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func deleteReply() async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Clusters.Mapping.Reply.DeleteHeaders, AlgoliaContracts.API.V1.Clusters.Mapping.Reply.Delete> {
         try await self.contract.v1.clusters.mapping.delete(userId: self.userId)
     }

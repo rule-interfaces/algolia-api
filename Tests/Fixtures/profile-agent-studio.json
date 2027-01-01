@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Agent.Studio",
+  "description": "Tests/Fixtures/agent-studio.yml",
   "module": "Algolia Agent Studio",
   "corrections": {
     "paths": {

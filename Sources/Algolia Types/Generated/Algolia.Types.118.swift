@@ -6,6 +6,7 @@ extension Algolia {
     public struct Passthrough: Hashable, Sendable, JSON.Coded {
         public var source: Algolia.PassthroughExternalProviderSource
 
+        @inline(never)
         public init(source: Algolia.PassthroughExternalProviderSource) {
             self.source = source
         }

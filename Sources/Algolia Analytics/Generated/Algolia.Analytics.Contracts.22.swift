@@ -51,7 +51,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Status {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Status.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Get: Hashable, Sendable, JSON.Coded {
         @Named("updatedAt")
         public var updatedAt: String?

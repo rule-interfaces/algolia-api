@@ -14,6 +14,7 @@ extension Algolia {
         @Named("userData")
         public var userData: JSON?
 
+        @inline(never)
         public init(
             params: Algolia.ConsequenceParams? = nil,
             promote: [Algolia.Promote]? = nil,

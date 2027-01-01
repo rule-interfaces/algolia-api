@@ -3,7 +3,7 @@ public import JSON
 public import JSON_Macros
 
 extension Algolia {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Languages: Hashable, Sendable, JSON.Coded {
         public var plurals: Algolia.Languages.Plurals?
         public var stopwords: Algolia.Languages.Stopwords?

@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Crawler",
+  "description": "Tests/Fixtures/crawler.yml",
   "module": "Algolia Crawler",
   "corrections": {
     "paths": {

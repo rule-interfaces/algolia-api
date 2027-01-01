@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Analytics",
+  "description": "Tests/Fixtures/analytics.yml",
   "module": "Algolia Analytics",
   "also": [
     "Tests/Fixtures/abtesting-v3.yml",

@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Personalization",
+  "description": "Tests/Fixtures/personalization.yml",
   "module": "Algolia Personalization",
   "corrections": {
     "paths": {

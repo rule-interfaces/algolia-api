@@ -149,7 +149,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Request {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAlgoliaUserId: String
 
         public init(xAlgoliaUserId: String) {
@@ -174,7 +174,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -196,7 +196,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -218,7 +218,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -228,7 +228,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

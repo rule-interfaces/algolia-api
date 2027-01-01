@@ -13,17 +13,20 @@ extension Algolia.Path.V1.Clusters {
 }
 
 extension Algolia.Path.V1.Clusters.Mapping {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list(page: Int64? = nil, hitsPerPage: Int64? = nil) async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Mapping.Reply.List {
         try await self.contract.v1.clusters.mapping.list(AlgoliaContracts.API.V1.Clusters.Mapping.Request.ListQuery(page: page, hitsPerPage: hitsPerPage)).body
     }
 
-    public func create(
-        _ headers: AlgoliaContracts.API.V1.Clusters.Mapping.Request.CreateHeaders,
-        _ request: AlgoliaContracts.API.V1.Clusters.Mapping.Request.Create
-    ) async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Mapping.Reply.Create {
-        try await self.contract.v1.clusters.mapping.create(headers, request).body
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
+    public func create(cluster: String, xAlgoliaUserId: String) async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Mapping.Reply.Create {
+        try await self.contract.v1.clusters.mapping.create(
+            AlgoliaContracts.API.V1.Clusters.Mapping.Request.CreateHeaders(xAlgoliaUserId: xAlgoliaUserId),
+            AlgoliaContracts.API.V1.Clusters.Mapping.Request.Create(cluster: cluster)
+        ).body
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func listReply(
         page: Int64? = nil,
         hitsPerPage: Int64? = nil
@@ -31,10 +34,14 @@ extension Algolia.Path.V1.Clusters.Mapping {
         try await self.contract.v1.clusters.mapping.list(AlgoliaContracts.API.V1.Clusters.Mapping.Request.ListQuery(page: page, hitsPerPage: hitsPerPage))
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func createReply(
-        _ headers: AlgoliaContracts.API.V1.Clusters.Mapping.Request.CreateHeaders,
-        _ request: AlgoliaContracts.API.V1.Clusters.Mapping.Request.Create
+        cluster: String,
+        xAlgoliaUserId: String
     ) async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Clusters.Mapping.Reply.CreateHeaders, AlgoliaContracts.API.V1.Clusters.Mapping.Reply.Create> {
-        try await self.contract.v1.clusters.mapping.create(headers, request)
+        try await self.contract.v1.clusters.mapping.create(
+            AlgoliaContracts.API.V1.Clusters.Mapping.Request.CreateHeaders(xAlgoliaUserId: xAlgoliaUserId),
+            AlgoliaContracts.API.V1.Clusters.Mapping.Request.Create(cluster: cluster)
+        )
     }
 }

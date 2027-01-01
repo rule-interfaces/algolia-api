@@ -8,6 +8,7 @@ extension Algolia {
         @Named("externalProvider")
         public var externalProvider: Algolia.PassthroughExternalProvider
 
+        @inline(never)
         public init(externalProvider: Algolia.PassthroughExternalProvider) {
             self.externalProvider = externalProvider
         }

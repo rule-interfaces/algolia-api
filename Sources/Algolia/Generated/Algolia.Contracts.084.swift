@@ -18,10 +18,31 @@ extension Algolia.Path.V1.Index.Synonyms.Item {
     public func get() async throws(Algolia.Failure) -> Algolia.SynonymHit { try await self.contract.v1.indexes.synonyms.get(indexName: self.indexName, objectId: self.objectId).body }
 
     public func replace(
-        _ query: AlgoliaContracts.API.V1.Indexes.Synonyms.Request.ReplaceQuery,
-        _ request: AlgoliaContracts.API.V1.Indexes.Synonyms.Request.Replace
+        objectId: String,
+        type: AlgoliaContracts.API.V1.Indexes.Synonyms.Request.Replace.TypeValue,
+        forwardToReplicas: Bool? = nil,
+        synonyms: [String]? = nil,
+        input: String? = nil,
+        word: String? = nil,
+        corrections: [String]? = nil,
+        placeholder: String? = nil,
+        replacements: [String]? = nil
     ) async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Indexes.Synonyms.Reply.Replace {
-        try await self.contract.v1.indexes.synonyms.replace(indexName: self.indexName, objectId: self.objectId, query, request).body
+        try await self.contract.v1.indexes.synonyms.replace(
+            indexName: self.indexName,
+            objectId: self.objectId,
+            AlgoliaContracts.API.V1.Indexes.Synonyms.Request.ReplaceQuery(forwardToReplicas: forwardToReplicas),
+            AlgoliaContracts.API.V1.Indexes.Synonyms.Request.Replace(
+                objectId: objectId,
+                type: type,
+                synonyms: synonyms,
+                input: input,
+                word: word,
+                corrections: corrections,
+                placeholder: placeholder,
+                replacements: replacements
+            )
+        ).body
     }
 
     public func delete(forwardToReplicas: Bool? = nil) async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Indexes.Synonyms.Reply.Delete {
@@ -37,10 +58,31 @@ extension Algolia.Path.V1.Index.Synonyms.Item {
     }
 
     public func replaceReply(
-        _ query: AlgoliaContracts.API.V1.Indexes.Synonyms.Request.ReplaceQuery,
-        _ request: AlgoliaContracts.API.V1.Indexes.Synonyms.Request.Replace
+        objectId: String,
+        type: AlgoliaContracts.API.V1.Indexes.Synonyms.Request.Replace.TypeValue,
+        forwardToReplicas: Bool? = nil,
+        synonyms: [String]? = nil,
+        input: String? = nil,
+        word: String? = nil,
+        corrections: [String]? = nil,
+        placeholder: String? = nil,
+        replacements: [String]? = nil
     ) async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Indexes.Synonyms.Reply.ReplaceHeaders, AlgoliaContracts.API.V1.Indexes.Synonyms.Reply.Replace> {
-        try await self.contract.v1.indexes.synonyms.replace(indexName: self.indexName, objectId: self.objectId, query, request)
+        try await self.contract.v1.indexes.synonyms.replace(
+            indexName: self.indexName,
+            objectId: self.objectId,
+            AlgoliaContracts.API.V1.Indexes.Synonyms.Request.ReplaceQuery(forwardToReplicas: forwardToReplicas),
+            AlgoliaContracts.API.V1.Indexes.Synonyms.Request.Replace(
+                objectId: objectId,
+                type: type,
+                synonyms: synonyms,
+                input: input,
+                word: word,
+                corrections: corrections,
+                placeholder: placeholder,
+                replacements: replacements
+            )
+        )
     }
 
     public func deleteReply(

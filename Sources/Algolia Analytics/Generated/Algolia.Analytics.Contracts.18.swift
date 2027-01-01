@@ -82,7 +82,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Conversions.AddToCartRate {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Conversions.AddToCartRate.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -96,7 +96,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Conversions.AddToCartRate.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Conversions.AddToCartRate.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Get: Hashable, Sendable, JSON.Coded {
         @Named("trackedSearchCount")
         public var trackedSearchCount: Int64
@@ -147,7 +147,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Conversions.AddToCartRate.Reply.GetHe
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Conversions.AddToCartRate.Reply.Get {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Dates: Hashable, Sendable, JSON.Coded {
         @Named("trackedSearchCount")
         public var trackedSearchCount: Int64

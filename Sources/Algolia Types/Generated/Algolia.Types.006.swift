@@ -127,6 +127,7 @@ extension Algolia {
         public var reRankingApplyFilter: Algolia.ReRankingApplyFilter?
         public var primary: String?
 
+        @inline(never)
         public init(
             attributesForFaceting: [String]? = nil,
             replicas: [String]? = nil,

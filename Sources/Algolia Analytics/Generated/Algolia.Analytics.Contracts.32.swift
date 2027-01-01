@@ -72,7 +72,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Estimate {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Estimate.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

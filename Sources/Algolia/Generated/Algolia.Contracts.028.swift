@@ -52,7 +52,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Top {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Top.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

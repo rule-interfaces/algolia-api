@@ -13,6 +13,7 @@ extension Algolia.Path.V1.Clusters.Mapping {
 }
 
 extension Algolia.Path.V1.Clusters.Mapping.Search {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
         query: String,
         clusterName: String? = nil,
@@ -24,6 +25,7 @@ extension Algolia.Path.V1.Clusters.Mapping.Search {
         ).body
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func createReply(
         query: String,
         clusterName: String? = nil,

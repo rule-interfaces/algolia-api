@@ -3,7 +3,7 @@ public import JSON
 public import JSON_Macros
 
 extension Algolia.Query.Suggestions {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct ConfigurationResponse: Hashable, Sendable, JSON.Coded {
         @Named("appID")
         public var appId: String

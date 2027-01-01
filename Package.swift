@@ -32,6 +32,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
+        .package(url: "https://github.com/rule-codes/async-sequence", branch: "main"),
         .package(url: "https://github.com/rule-codes/coder", branch: "main", traits: ["Macros", "Syntax"]),
         .package(url: "https://github.com/rule-codes/form", branch: "main", traits: ["IETF_RFC_791", "IETF_RFC_9562", "Macros"]),
         .package(url: "https://github.com/rule-codes/http", branch: "main"),
@@ -143,6 +144,7 @@ let package = Package(
             name: "Algolia Agent Studio",
             dependencies: [
                 .target(name: "Algolia Agent Studio Types"),
+                .product(name: "Async Sequence", package: "async-sequence"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "Form", package: "form"),
                 .product(name: "Form Macros", package: "form"),

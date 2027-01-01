@@ -1,6 +1,7 @@
 #if (os(macOS) || os(Linux)) && !DEBUG
     import Algolia_Ingestion
     import Benchmark
+    import Form
     import Testing
 
     extension Allocations {
@@ -71,6 +72,22 @@
             Self.record("AlgoliaIngestionContracts.API.V2.Tasks.Delete.route", expected: 2) { Benchmark.consume(AlgoliaIngestionContracts.API.V2.Tasks.Delete.route) }
             Self.record("AlgoliaIngestionContracts.API.V2.Tasks.Run.route", expected: 3) { Benchmark.consume(AlgoliaIngestionContracts.API.V2.Tasks.Run.route) }
             Self.record("AlgoliaIngestionContracts.API.V2.Tasks.Push.route", expected: 3) { Benchmark.consume(AlgoliaIngestionContracts.API.V2.Tasks.Push.route) }
+            Self.record("Algolia.Ingestion.Joined.Fields.shape", expected: 2) { Benchmark.consume(Algolia.Ingestion.Joined<Swift.Int64>.fields.shape) }
+            do {
+                var trail = Form.Shape.Trail()
+                Self.record("Algolia.Ingestion.Joined.Fields.shape(in:)", expected: 2) { Benchmark.consume(Algolia.Ingestion.Joined<Swift.Int64>.fields.shape(in: &trail)) }
+            }
+            do {
+                var node = Form.Node.value("1,2")
+                Self.record("Algolia.Ingestion.Joined.Fields.parse(_:)", expected: 3) { do { Benchmark.consume(try Algolia.Ingestion.Joined<Swift.Int64>.fields.parse(&node)) } catch {} }
+            }
+            do {
+                var node = Form.Node.empty
+                let joined: Algolia.Ingestion.Joined<Swift.Int64> = [1, 2]
+                Self.record("Algolia.Ingestion.Joined.Fields.serialize(_:into:)", expected: 0) {
+                    do { Benchmark.consume(try Algolia.Ingestion.Joined<Swift.Int64>.fields.serialize(joined, into: &node)) } catch {}
+                }
+            }
         }
     }
 #endif

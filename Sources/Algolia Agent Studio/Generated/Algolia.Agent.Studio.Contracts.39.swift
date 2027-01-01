@@ -13,9 +13,15 @@ extension Algolia.Agent.Studio.Path.V1.Agent.Conversations {
 
 extension Algolia.Agent.Studio.Path.V1.Agent.Conversations.Export {
     public func list(
-        _ query: AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Export.Request.ListQuery,
-        _ headers: AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Export.Request.ListHeaders
+        startDate: String? = nil,
+        endDate: String? = nil,
+        ephemeral: Bool? = nil,
+        xAlgoliaSecureUserToken: String? = nil
     ) async throws(Algolia.Agent.Studio.Failure) -> [Algolia.Agent.Studio.ConversationFullResponse] {
-        try await self.contract.v1.agents.conversations.export.list(agentId: self.agentId, query, headers)
+        try await self.contract.v1.agents.conversations.export.list(
+            agentId: self.agentId,
+            AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Export.Request.ListQuery(startDate: startDate, endDate: endDate, ephemeral: ephemeral),
+            AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Export.Request.ListHeaders(xAlgoliaSecureUserToken: xAlgoliaSecureUserToken)
+        )
     }
 }

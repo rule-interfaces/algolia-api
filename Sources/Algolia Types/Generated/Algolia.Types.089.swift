@@ -6,6 +6,7 @@ extension Algolia {
     public struct CompositionPassthroughBehavior: Hashable, Sendable, JSON.Coded {
         public var passthrough: Algolia.Passthrough
 
+        @inline(never)
         public init(passthrough: Algolia.Passthrough) {
             self.passthrough = passthrough
         }

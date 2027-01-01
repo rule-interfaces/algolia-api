@@ -18,6 +18,7 @@ extension Algolia {
         @Named("fallbackParameters")
         public var fallbackParameters: Algolia.FallbackParams?
 
+        @inline(never)
         public init(
             indexName: String,
             threshold: Double,

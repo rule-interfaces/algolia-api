@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Insights",
+  "description": "Tests/Fixtures/insights.yml",
   "module": "Algolia Insights",
   "corrections": {
     "paths": {

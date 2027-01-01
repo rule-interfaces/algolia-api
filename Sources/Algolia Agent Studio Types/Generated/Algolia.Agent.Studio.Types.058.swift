@@ -14,6 +14,7 @@ extension Algolia.Agent.Studio {
         @Named("searchControls")
         public var searchControls: Algolia.Agent.Studio.IndexSearchParameters?
 
+        @inline(never)
         public init(
             index: String,
             description: String,

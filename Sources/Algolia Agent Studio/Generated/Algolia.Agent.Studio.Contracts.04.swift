@@ -60,7 +60,7 @@ extension AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Export.Request
 }
 
 extension AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Export.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAlgoliaSecureUserToken: String?
 
         public init(xAlgoliaSecureUserToken: String? = nil) {

@@ -48,7 +48,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Patterns.Fields {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Patterns.Fields.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
         public var cacheControl: String?
 

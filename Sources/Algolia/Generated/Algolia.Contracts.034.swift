@@ -101,7 +101,7 @@ extension AlgoliaContracts.API.V1.Security.Sources {
 }
 
 extension AlgoliaContracts.API.V1.Security.Sources.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -111,7 +111,7 @@ extension AlgoliaContracts.API.V1.Security.Sources.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Security.Sources.Reply {
-    public struct ReplaceHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReplaceHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -133,7 +133,7 @@ extension AlgoliaContracts.API.V1.Security.Sources.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Security.Sources.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

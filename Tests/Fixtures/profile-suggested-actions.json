@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Suggested.Actions",
+  "description": "Tests/Fixtures/suggested-actions.yml",
   "module": "Algolia Suggested Actions",
   "corrections": {
     "paths": {

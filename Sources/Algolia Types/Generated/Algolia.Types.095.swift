@@ -167,6 +167,7 @@ extension Algolia {
         @Named("facetFilters")
         public var facetFilters: Algolia.FacetFilters?
 
+        @inline(never)
         public init(
             similarQuery: String? = nil,
             filters: String? = nil,

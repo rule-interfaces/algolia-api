@@ -474,7 +474,7 @@ extension AlgoliaContracts.API.V1.Indexes {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct QueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct QueryHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -484,7 +484,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct BrowseHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct BrowseHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -494,7 +494,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -522,7 +522,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct DeleteIndexNameHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteIndexNameHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -547,7 +547,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -557,7 +557,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct ReplaceHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReplaceHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -585,7 +585,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct DeleteIndexNameObjectIdHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteIndexNameObjectIdHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -610,7 +610,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct DeleteByQueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteByQueryHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -620,7 +620,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct ClearHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ClearHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -630,7 +630,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct PartialHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PartialHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -658,7 +658,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct BatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct BatchHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -668,7 +668,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct OperationHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct OperationHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -678,7 +678,7 @@ extension AlgoliaContracts.API.V1.Indexes.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

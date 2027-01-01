@@ -104,6 +104,7 @@ extension Algolia {
         @Named("sumOrFiltersScores")
         public var sumOrFiltersScores: Bool?
 
+        @inline(never)
         public init(
             advancedSyntax: Bool? = nil,
             advancedSyntaxFeatures: [Algolia.MainInjectionQueryParameters.AdvancedSyntaxFeatures]? = nil,

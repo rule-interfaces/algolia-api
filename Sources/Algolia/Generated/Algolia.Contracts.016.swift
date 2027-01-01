@@ -90,7 +90,7 @@ extension AlgoliaContracts.API.V1.Indexes.Task {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Task.Reply {
-    public struct GetIndexNameTaskIdHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetIndexNameTaskIdHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -100,7 +100,7 @@ extension AlgoliaContracts.API.V1.Indexes.Task.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Task.Reply {
-    public struct GetIndexNameModelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetIndexNameModelHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

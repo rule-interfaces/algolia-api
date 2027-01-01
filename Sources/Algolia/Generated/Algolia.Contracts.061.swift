@@ -13,8 +13,10 @@ extension Algolia.Path.V1 {
 }
 
 extension Algolia.Path.V1.Clusters {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list() async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Reply.List { try await self.contract.v1.clusters.list().body }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func listReply() async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Clusters.Reply.ListHeaders, AlgoliaContracts.API.V1.Clusters.Reply.List> {
         try await self.contract.v1.clusters.list()
     }

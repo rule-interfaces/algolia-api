@@ -13,6 +13,7 @@ extension Algolia {
         public var ordering: Algolia.InjectionMainExternalProvider.Ordering?
         public var params: Algolia.MainInjectionQueryParameters?
 
+        @inline(never)
         public init(
             index: String,
             configurationId: String,

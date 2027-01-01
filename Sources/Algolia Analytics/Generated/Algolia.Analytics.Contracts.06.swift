@@ -105,7 +105,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Searches {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Searches.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

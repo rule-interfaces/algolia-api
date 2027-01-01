@@ -13,8 +13,10 @@ extension Algolia.Ingestion.Path.V1 {
 }
 
 extension Algolia.Ingestion.Path.V1.Task {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get() async throws(Algolia.Ingestion.Failure) -> Algolia.Ingestion.TaskV1 { try await self.contract.v1.tasks.get(taskId: self.taskId) }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func update(
         destinationId: String? = nil,
         trigger: Algolia.Ingestion.TriggerUpdateInput? = nil,
@@ -28,8 +30,10 @@ extension Algolia.Ingestion.Path.V1.Task {
         )
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func delete() async throws(Algolia.Ingestion.Failure) -> Algolia.Ingestion.DeleteResponse { try await self.contract.v1.tasks.delete(taskId: self.taskId) }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func run(runMetadata: JSON? = nil) async throws(Algolia.Ingestion.Failure) -> Algolia.Ingestion.RunResponse {
         try await self.contract.v1.tasks.run(taskId: self.taskId, AlgoliaIngestionContracts.API.V1.Tasks.Request.Run(runMetadata: runMetadata))
     }

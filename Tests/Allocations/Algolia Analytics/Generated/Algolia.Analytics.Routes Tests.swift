@@ -1,6 +1,7 @@
 #if (os(macOS) || os(Linux)) && !DEBUG
     import Algolia_Analytics
     import Benchmark
+    import Form
     import Testing
 
     extension Allocations {
@@ -53,6 +54,22 @@
             Self.record("AlgoliaAnalyticsContracts.API.V3.Abtests.Get.route", expected: 4) { Benchmark.consume(AlgoliaAnalyticsContracts.API.V3.Abtests.Get.route) }
             Self.record("AlgoliaAnalyticsContracts.API.V3.Abtests.Delete.route", expected: 2) { Benchmark.consume(AlgoliaAnalyticsContracts.API.V3.Abtests.Delete.route) }
             Self.record("AlgoliaAnalyticsContracts.API.V3.Abtests.Stop.route", expected: 3) { Benchmark.consume(AlgoliaAnalyticsContracts.API.V3.Abtests.Stop.route) }
+            Self.record("Algolia.Analytics.Joined.Fields.shape", expected: 2) { Benchmark.consume(Algolia.Analytics.Joined<Swift.Int64>.fields.shape) }
+            do {
+                var trail = Form.Shape.Trail()
+                Self.record("Algolia.Analytics.Joined.Fields.shape(in:)", expected: 2) { Benchmark.consume(Algolia.Analytics.Joined<Swift.Int64>.fields.shape(in: &trail)) }
+            }
+            do {
+                var node = Form.Node.value("1,2")
+                Self.record("Algolia.Analytics.Joined.Fields.parse(_:)", expected: 3) { do { Benchmark.consume(try Algolia.Analytics.Joined<Swift.Int64>.fields.parse(&node)) } catch {} }
+            }
+            do {
+                var node = Form.Node.empty
+                let joined: Algolia.Analytics.Joined<Swift.Int64> = [1, 2]
+                Self.record("Algolia.Analytics.Joined.Fields.serialize(_:into:)", expected: 0) {
+                    do { Benchmark.consume(try Algolia.Analytics.Joined<Swift.Int64>.fields.serialize(joined, into: &node)) } catch {}
+                }
+            }
         }
     }
 #endif

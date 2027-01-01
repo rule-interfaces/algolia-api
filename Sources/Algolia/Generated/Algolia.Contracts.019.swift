@@ -91,7 +91,7 @@ extension AlgoliaContracts.API.V1.Indexes.Recommend.Rules {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Recommend.Rules.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -101,7 +101,7 @@ extension AlgoliaContracts.API.V1.Indexes.Recommend.Rules.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Recommend.Rules.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

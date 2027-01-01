@@ -1,4 +1,5 @@
 public import Algolia_Agent_Studio_Types
+public import Async_Sequence
 import Coder_Macros
 public import Form
 public import Form_Macros
@@ -34,7 +35,7 @@ extension AlgoliaAgentStudioContracts.API.V1 {
                 _ query: AlgoliaAgentStudioContracts.API.V1.Agents.Request.CompletionsQuery,
                 _ headers: AlgoliaAgentStudioContracts.API.V1.Agents.Request.CompletionsHeaders,
                 _ request: Algolia.Agent.Studio.AgentCompletionRequestUnion
-            ) async throws(Algolia.Agent.Studio.Failure) -> HTTP.Stream<JSON, Algolia.Agent.Studio.Failure>
+            ) async throws(Algolia.Agent.Studio.Failure) -> Async.Sequence.Witness<JSON, Algolia.Agent.Studio.Failure>
             func completions(
                 agentId: String,
                 _ query: AlgoliaAgentStudioContracts.API.V1.Agents.Request.CompletionsQuery,
@@ -292,7 +293,7 @@ extension AlgoliaAgentStudioContracts.API.V1.Agents.Request {
 }
 
 extension AlgoliaAgentStudioContracts.API.V1.Agents.Request {
-    public struct CompletionsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CompletionsHeaders: Hashable, HTTP.Header.Record {
         public var xAlgoliaSecureUserToken: String?
 
         public init(xAlgoliaSecureUserToken: String? = nil) {

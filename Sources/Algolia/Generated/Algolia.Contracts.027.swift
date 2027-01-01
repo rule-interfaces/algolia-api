@@ -60,7 +60,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Batch {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Batch.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xAlgoliaUserId: String
 
         public init(xAlgoliaUserId: String) {
@@ -87,7 +87,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Batch {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Batch.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

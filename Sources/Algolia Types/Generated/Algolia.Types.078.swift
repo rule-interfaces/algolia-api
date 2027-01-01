@@ -148,6 +148,7 @@ extension Algolia {
         public var disableNeuralSearch: Bool?
         public var cursor: String?
 
+        @inline(never)
         public init(
             query: String? = nil,
             similarQuery: String? = nil,

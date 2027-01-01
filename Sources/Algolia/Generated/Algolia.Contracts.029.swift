@@ -81,7 +81,7 @@ extension AlgoliaContracts.API.V1.Clusters.Mapping.Search {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Mapping.Search.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

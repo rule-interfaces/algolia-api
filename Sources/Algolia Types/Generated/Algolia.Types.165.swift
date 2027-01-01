@@ -8,6 +8,7 @@ extension Algolia {
         @Named("externalProvider")
         public var externalProvider: Algolia.InjectedItemExternalProvider
 
+        @inline(never)
         public init(externalProvider: Algolia.InjectedItemExternalProvider) {
             self.externalProvider = externalProvider
         }

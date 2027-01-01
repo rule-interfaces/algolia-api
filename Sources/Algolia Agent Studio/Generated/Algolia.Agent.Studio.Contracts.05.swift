@@ -137,7 +137,7 @@ extension AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Request {
 }
 
 extension AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xAlgoliaSecureUserToken: String?
 
         public init(xAlgoliaSecureUserToken: String? = nil) {
@@ -182,7 +182,7 @@ extension AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Request {
 }
 
 extension AlgoliaAgentStudioContracts.API.V1.Agents.Conversations.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xAlgoliaSecureUserToken: String?
 
         public init(xAlgoliaSecureUserToken: String? = nil) {

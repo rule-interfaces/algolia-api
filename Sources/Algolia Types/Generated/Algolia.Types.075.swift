@@ -147,6 +147,7 @@ extension Algolia {
         @Named("disableNeuralSearch")
         public var disableNeuralSearch: Bool?
 
+        @inline(never)
         public init(
             query: String? = nil,
             similarQuery: String? = nil,

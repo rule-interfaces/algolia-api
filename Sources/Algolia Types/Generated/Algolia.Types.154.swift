@@ -11,6 +11,7 @@ extension Algolia {
         public var configurationParams: JSON?
         public var params: Algolia.MainInjectionQueryParameters?
 
+        @inline(never)
         public init(configurationId: String, configurationParams: JSON? = nil, params: Algolia.MainInjectionQueryParameters? = nil) {
             self.configurationId = configurationId
             self.configurationParams = configurationParams

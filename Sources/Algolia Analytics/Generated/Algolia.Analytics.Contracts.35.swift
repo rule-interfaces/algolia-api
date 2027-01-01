@@ -227,7 +227,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -241,7 +241,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct List: Hashable, Sendable, JSON.Coded {
         public var count: Int64
         public var total: Int64
@@ -256,7 +256,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -270,7 +270,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -284,7 +284,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -298,7 +298,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Reply {
-    public struct StopHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct StopHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

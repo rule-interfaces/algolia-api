@@ -116,7 +116,7 @@ extension AlgoliaContracts.API.V1.Dictionaries {
 }
 
 extension AlgoliaContracts.API.V1.Dictionaries.Reply {
-    public struct BatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct BatchHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -126,7 +126,7 @@ extension AlgoliaContracts.API.V1.Dictionaries.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Dictionaries.Reply {
-    public struct SearchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SearchHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

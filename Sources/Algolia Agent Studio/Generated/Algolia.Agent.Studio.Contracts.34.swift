@@ -1,6 +1,5 @@
 public import Algolia_Agent_Studio_Types
-public import HTTP
-public import HTTP_Router_Interface
+public import Async_Sequence
 public import JSON
 
 extension Algolia.Agent.Studio.Path.V1 {
@@ -58,17 +57,26 @@ extension Algolia.Agent.Studio.Path.V1.Agent {
         _ query: AlgoliaAgentStudioContracts.API.V1.Agents.Request.CompletionsQuery,
         _ headers: AlgoliaAgentStudioContracts.API.V1.Agents.Request.CompletionsHeaders,
         _ request: Algolia.Agent.Studio.AgentCompletionRequestUnion
-    ) async throws(Algolia.Agent.Studio.Failure) -> HTTP.Stream<JSON, Algolia.Agent.Studio.Failure> {
+    ) async throws(Algolia.Agent.Studio.Failure) -> Async.Sequence.Witness<JSON, Algolia.Agent.Studio.Failure> {
         try await self.contract.v1.agents.completionsStream(agentId: self.agentId, query, headers, request)
     }
 
     public func publish() async throws(Algolia.Agent.Studio.Failure) -> Algolia.Agent.Studio.AgentWithVersionResponse { try await self.contract.v1.agents.publish(agentId: self.agentId) }
 
     public func tasks(
-        _ query: AlgoliaAgentStudioContracts.API.V1.Agents.Request.TasksQuery,
-        _ request: AlgoliaAgentStudioContracts.API.V1.Agents.Request.Tasks
+        input: JSON,
+        stream: Bool? = nil,
+        cache: Bool? = nil,
+        analytics: Bool? = nil,
+        task: String? = nil,
+        kind: String? = nil,
+        configuration: Algolia.Agent.Studio.AgentTestConfiguration? = nil
     ) async throws(Algolia.Agent.Studio.Failure) -> Algolia.Agent.Studio.TaskResponse {
-        try await self.contract.v1.agents.tasks(agentId: self.agentId, query, request)
+        try await self.contract.v1.agents.tasks(
+            agentId: self.agentId,
+            AlgoliaAgentStudioContracts.API.V1.Agents.Request.TasksQuery(stream: stream, cache: cache, analytics: analytics),
+            AlgoliaAgentStudioContracts.API.V1.Agents.Request.Tasks(input: input, task: task, kind: kind, configuration: configuration)
+        )
     }
 
     public func unpublish() async throws(Algolia.Agent.Studio.Failure) -> Algolia.Agent.Studio.AgentWithVersionResponse { try await self.contract.v1.agents.unpublish(agentId: self.agentId) }

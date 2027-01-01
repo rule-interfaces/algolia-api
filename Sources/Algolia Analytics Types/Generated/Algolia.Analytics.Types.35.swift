@@ -27,7 +27,7 @@ extension Algolia.Analytics.TopHitsResponseWithRevenueAnalytics.Hits {
 }
 
 extension Algolia.Analytics.TopHitsResponseWithRevenueAnalytics {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Hits: Hashable, Sendable, JSON.Coded {
         public var hit: String
         public var count: Int64

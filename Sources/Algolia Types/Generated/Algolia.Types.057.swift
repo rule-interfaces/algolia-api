@@ -156,6 +156,7 @@ extension Algolia {
         @Named("disableNeuralSearch")
         public var disableNeuralSearch: Bool?
 
+        @inline(never)
         public init(
             facet: String,
             indexName: String,

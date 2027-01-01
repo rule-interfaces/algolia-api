@@ -72,7 +72,7 @@ extension AlgoliaContracts.API.V1.Indexes.All.Queries {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.All.Queries.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

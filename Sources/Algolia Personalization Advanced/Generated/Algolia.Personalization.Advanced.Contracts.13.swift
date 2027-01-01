@@ -16,6 +16,7 @@ extension Algolia.Personalization.Advanced.Path.V2.Realtime.UserToken {
         try await self.contract.v2.realtime.users.get(userToken: self.userToken)
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func compute() async throws(Algolia.Personalization.Advanced.Failure) -> AlgoliaPersonalizationAdvancedContracts.API.V2.Realtime.Users.Reply.Compute {
         try await self.contract.v2.realtime.users.compute(userToken: self.userToken)
     }

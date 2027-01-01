@@ -50,7 +50,7 @@ extension AlgoliaContracts.API.V1.Clusters {
 }
 
 extension AlgoliaContracts.API.V1.Clusters.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

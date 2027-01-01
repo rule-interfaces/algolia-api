@@ -13,6 +13,7 @@ extension Algolia.Analytics.Path.V2 {
 }
 
 extension Algolia.Analytics.Path.V2.Abtests {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list(
         offset: Int64? = nil,
         limit: Int64? = nil,
@@ -22,10 +23,12 @@ extension Algolia.Analytics.Path.V2.Abtests {
         try await self.contract.v2.abtests.list(AlgoliaAnalyticsContracts.API.V2.Abtests.Request.ListQuery(offset: offset, limit: limit, indexPrefix: indexPrefix, indexSuffix: indexSuffix)).body
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(name: String, variants: [Algolia.Analytics.AddABTestsVariantV2], endAt: String) async throws(Algolia.Analytics.Failure) -> Algolia.Analytics.ABTestResponse {
         try await self.contract.v2.abtests.create(AlgoliaAnalyticsContracts.API.V2.Abtests.Request.Create(name: name, variants: variants, endAt: endAt)).body
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func listReply(
         offset: Int64? = nil,
         limit: Int64? = nil,
@@ -35,6 +38,7 @@ extension Algolia.Analytics.Path.V2.Abtests {
         try await self.contract.v2.abtests.list(AlgoliaAnalyticsContracts.API.V2.Abtests.Request.ListQuery(offset: offset, limit: limit, indexPrefix: indexPrefix, indexSuffix: indexSuffix))
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func createReply(
         name: String,
         variants: [Algolia.Analytics.AddABTestsVariantV2],

@@ -258,7 +258,7 @@ extension AlgoliaContracts.API.V1.Compositions {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Reply {
-    public struct RunHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RunHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -268,7 +268,7 @@ extension AlgoliaContracts.API.V1.Compositions.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -278,7 +278,7 @@ extension AlgoliaContracts.API.V1.Compositions.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -288,7 +288,7 @@ extension AlgoliaContracts.API.V1.Compositions.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Reply {
-    public struct ReplaceHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReplaceHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -310,7 +310,7 @@ extension AlgoliaContracts.API.V1.Compositions.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -332,7 +332,7 @@ extension AlgoliaContracts.API.V1.Compositions.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Compositions.Reply {
-    public struct SortingStrategyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SortingStrategyHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

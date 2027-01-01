@@ -12,5 +12,6 @@ extension Algolia.Ingestion.Path.V1.Task {
 }
 
 extension Algolia.Ingestion.Path.V1.Task.Enable {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func replace() async throws(Algolia.Ingestion.Failure) -> Algolia.Ingestion.TaskUpdateResponse { try await self.contract.v1.tasks.enable.replace(taskId: self.taskId) }
 }

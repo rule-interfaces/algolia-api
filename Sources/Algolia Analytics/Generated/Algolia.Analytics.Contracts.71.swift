@@ -14,16 +14,54 @@ extension Algolia.Analytics.Path.V3.Patterns {
 
 extension Algolia.Analytics.Path.V3.Patterns.Table {
     public func create(
-        _ query: AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.CreateQuery,
-        _ request: AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.Create
+        metrics: [Algolia.Analytics.FieldReference],
+        parameters: [Algolia.Analytics.ParameterDefinition],
+        index: String? = nil,
+        domain: String? = nil,
+        groupBy: [Algolia.Analytics.FieldReference]? = nil,
+        filters: [Algolia.Analytics.FilterDefinition]? = nil,
+        orderBy: [Algolia.Analytics.OrderDefinition]? = nil,
+        limit: Int64? = nil,
+        offset: Int64? = nil
     ) async throws(Algolia.Analytics.Failure) -> Algolia.Analytics.TableResponse {
-        try await self.contract.v3.patterns.table.create(query, request).body
+        try await self.contract.v3.patterns.table.create(
+            AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.CreateQuery(index: index),
+            AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.Create(
+                metrics: metrics,
+                parameters: parameters,
+                domain: domain,
+                groupBy: groupBy,
+                filters: filters,
+                orderBy: orderBy,
+                limit: limit,
+                offset: offset
+            )
+        ).body
     }
 
     public func createReply(
-        _ query: AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.CreateQuery,
-        _ request: AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.Create
+        metrics: [Algolia.Analytics.FieldReference],
+        parameters: [Algolia.Analytics.ParameterDefinition],
+        index: String? = nil,
+        domain: String? = nil,
+        groupBy: [Algolia.Analytics.FieldReference]? = nil,
+        filters: [Algolia.Analytics.FilterDefinition]? = nil,
+        orderBy: [Algolia.Analytics.OrderDefinition]? = nil,
+        limit: Int64? = nil,
+        offset: Int64? = nil
     ) async throws(Algolia.Analytics.Failure) -> HTTP.Reply.Message<AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Reply.CreateHeaders, Algolia.Analytics.TableResponse> {
-        try await self.contract.v3.patterns.table.create(query, request)
+        try await self.contract.v3.patterns.table.create(
+            AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.CreateQuery(index: index),
+            AlgoliaAnalyticsContracts.API.V3.Patterns.Table.Request.Create(
+                metrics: metrics,
+                parameters: parameters,
+                domain: domain,
+                groupBy: groupBy,
+                filters: filters,
+                orderBy: orderBy,
+                limit: limit,
+                offset: offset
+            )
+        )
     }
 }

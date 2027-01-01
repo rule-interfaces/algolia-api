@@ -126,6 +126,7 @@ extension Algolia.Crawler {
         @Named("reRankingApplyFilter")
         public var reRankingApplyFilter: Algolia.Crawler.ReRankingApplyFilter?
 
+        @inline(never)
         public init(
             attributesForFaceting: [String]? = nil,
             replicas: [String]? = nil,

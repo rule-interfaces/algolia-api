@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Algolia.Analytics {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct GetTopFiltersNoResultsResponse: Hashable, Sendable, JSON.Coded {
         public var values: [Algolia.Analytics.GetTopFiltersNoResultsValues]?
 

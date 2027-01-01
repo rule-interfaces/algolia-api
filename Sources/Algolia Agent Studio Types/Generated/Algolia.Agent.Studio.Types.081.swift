@@ -129,6 +129,7 @@ extension Algolia.Agent.Studio {
         public var percentileComputation: Bool?
         public var explain: [String]?
 
+        @inline(never)
         public init(
             queryType: Algolia.Agent.Studio.SearchParameters.QueryType? = nil,
             similarQuery: String? = nil,

@@ -13,9 +13,15 @@ extension Algolia.Ingestion.Path.V1 {
 
 extension Algolia.Ingestion.Path.V1.Index {
     public func create(
-        _ query: AlgoliaIngestionContracts.API.V1.Push.Request.CreateQuery,
-        _ request: AlgoliaIngestionContracts.API.V1.Push.Request.Create
+        action: AlgoliaIngestionContracts.API.V1.Push.Request.Create.Action,
+        records: [AlgoliaIngestionContracts.API.V1.Push.Request.Create.Records],
+        watch: Bool? = nil,
+        referenceIndexName: String? = nil
     ) async throws(Algolia.Ingestion.Failure) -> Algolia.Ingestion.WatchResponse {
-        try await self.contract.v1.push.create(indexName: self.indexName, query, request)
+        try await self.contract.v1.push.create(
+            indexName: self.indexName,
+            AlgoliaIngestionContracts.API.V1.Push.Request.CreateQuery(watch: watch, referenceIndexName: referenceIndexName),
+            AlgoliaIngestionContracts.API.V1.Push.Request.Create(action: action, records: records)
+        )
     }
 }

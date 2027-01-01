@@ -123,7 +123,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Settings {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Settings.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -137,7 +137,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Settings.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Settings.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -151,7 +151,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Abtests.Settings.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Abtests.Settings.Reply {
-    public struct ApplyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ApplyHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

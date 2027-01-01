@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia",
+  "description": "Tests/Fixtures/search.yml",
   "module": "Algolia",
   "also": [
     "Tests/Fixtures/recommend.yml",

@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Monitoring",
+  "description": "Tests/Fixtures/monitoring.yml",
   "module": "Algolia Monitoring",
   "corrections": {
     "paths": {

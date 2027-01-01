@@ -153,6 +153,7 @@ extension Algolia {
         @Named("disableNeuralSearch")
         public var disableNeuralSearch: Bool?
 
+        @inline(never)
         public init(
             indexName: String,
             extensions: Algolia.SearchExtensions? = nil,

@@ -12,6 +12,7 @@ extension Algolia.Ingestion.Path.V1 {
 }
 
 extension Algolia.Ingestion.Path.V1.Tasks {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list(
         itemsPerPage: Int64? = nil,
         page: Int64? = nil,
@@ -38,6 +39,7 @@ extension Algolia.Ingestion.Path.V1.Tasks {
         )
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
         sourceId: String,
         destinationId: String,

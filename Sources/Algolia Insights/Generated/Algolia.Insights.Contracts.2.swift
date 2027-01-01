@@ -44,7 +44,7 @@ extension AlgoliaInsightsContracts.API.V1.Usertokens {
 }
 
 extension AlgoliaInsightsContracts.API.V1.Usertokens.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

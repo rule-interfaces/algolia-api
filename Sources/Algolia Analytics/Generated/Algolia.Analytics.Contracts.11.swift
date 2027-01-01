@@ -139,7 +139,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Filters {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Filters.Reply {
-    public struct GetQueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetQueryHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?
@@ -153,7 +153,7 @@ extension AlgoliaAnalyticsContracts.API.V2.Filters.Reply {
 }
 
 extension AlgoliaAnalyticsContracts.API.V2.Filters.Reply {
-    public struct GetAttributeHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetAttributeHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

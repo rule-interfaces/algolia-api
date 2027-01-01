@@ -104,7 +104,7 @@ extension AlgoliaAnalyticsContracts.API.V3.Patterns.Timeseries {
 }
 
 extension AlgoliaAnalyticsContracts.API.V3.Patterns.Timeseries.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xRatelimitLimit: Int64?
         public var xRatelimitRemaining: Int64?
         public var xRatelimitReset: Int64?

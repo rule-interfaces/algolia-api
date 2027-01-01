@@ -1,5 +1,6 @@
 {
   "namespace": "Algolia.Ingestion",
+  "description": "Tests/Fixtures/ingestion.yml",
   "module": "Algolia Ingestion",
   "corrections": {
     "paths": {

@@ -14,6 +14,7 @@ extension Algolia {
         @Named("fallbackParameters")
         public var fallbackParameters: Algolia.MainInjectionQueryParameters?
 
+        @inline(never)
         public init(indexName: String, threshold: Int64, queryParameters: Algolia.MainInjectionQueryParameters? = nil, fallbackParameters: Algolia.MainInjectionQueryParameters? = nil) {
             self.indexName = indexName
             self.threshold = threshold

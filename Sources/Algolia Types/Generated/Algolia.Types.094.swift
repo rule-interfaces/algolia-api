@@ -167,6 +167,7 @@ extension Algolia {
         @Named("enableRules")
         public var enableRules: Bool?
 
+        @inline(never)
         public init(
             similarQuery: String? = nil,
             filters: String? = nil,

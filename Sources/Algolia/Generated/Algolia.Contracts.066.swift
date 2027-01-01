@@ -13,10 +13,12 @@ extension Algolia.Path.V1.Clusters.Mapping {
 }
 
 extension Algolia.Path.V1.Clusters.Mapping.Pending {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get(getClusters: Bool? = nil) async throws(Algolia.Failure) -> AlgoliaContracts.API.V1.Clusters.Mapping.Pending.Reply.Get {
         try await self.contract.v1.clusters.mapping.pending.get(AlgoliaContracts.API.V1.Clusters.Mapping.Pending.Request.GetQuery(getClusters: getClusters)).body
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func getReply(
         getClusters: Bool? = nil
     ) async throws(Algolia.Failure) -> HTTP.Reply.Message<AlgoliaContracts.API.V1.Clusters.Mapping.Pending.Reply.GetHeaders, AlgoliaContracts.API.V1.Clusters.Mapping.Pending.Reply.Get> {

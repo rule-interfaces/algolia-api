@@ -131,6 +131,7 @@ extension AlgoliaContracts.API.V1.Indexes.Rules.Request {
         public var scope: String?
         public var condition: Algolia.Condition?
 
+        @inline(never)
         public init(
             objectId: String,
             consequence: Algolia.Consequence,
@@ -172,7 +173,7 @@ extension AlgoliaContracts.API.V1.Indexes.Rules {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Rules.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -182,7 +183,7 @@ extension AlgoliaContracts.API.V1.Indexes.Rules.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Rules.Reply {
-    public struct ReplaceHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReplaceHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
@@ -192,7 +193,7 @@ extension AlgoliaContracts.API.V1.Indexes.Rules.Reply {
 }
 
 extension AlgoliaContracts.API.V1.Indexes.Rules.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {

@@ -16,6 +16,7 @@ extension Algolia {
         public var scope: String?
         public var condition: Algolia.Condition?
 
+        @inline(never)
         public init(
             objectId: String,
             consequence: Algolia.Consequence,

@@ -28,7 +28,7 @@ extension Algolia.Analytics.TopSearchesResponseWithAnalytics.Searches {
 }
 
 extension Algolia.Analytics.TopSearchesResponseWithAnalytics {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Searches: Hashable, Sendable, JSON.Coded {
         public var search: String
         public var count: Int64

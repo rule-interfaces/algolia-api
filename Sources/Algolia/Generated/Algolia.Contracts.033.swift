@@ -75,7 +75,7 @@ extension AlgoliaContracts.API.V1.Security.Sources.Append {
 }
 
 extension AlgoliaContracts.API.V1.Security.Sources.Append.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var correlationId: String?
 
         public init(correlationId: String? = nil) {
