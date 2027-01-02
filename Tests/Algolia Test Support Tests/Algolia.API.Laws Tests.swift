@@ -14,7 +14,7 @@ extension `Algolia.API.Laws Tests` {
         let call: Algolia.API.Call = .v1(.indexes(.clear(.init(indexName: "movies"))))
         let api = Algolia.API(sending: { request in
             guard request.target.reference == "/1/indexes/movies/clear" else { return HTTP.Router.Response(status: .notFound) }
-            return HTTP.Router.Response(status: .ok, headers: [], content: #"{"updatedAt":"2023-06-27T14:42:38.831Z","taskID":1514562690001}"#.utf8.map(Byte.init(bitPattern:)))
+            return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: #"{"updatedAt":"2023-06-27T14:42:38.831Z","taskID":1514562690001}"#))
         })
 
         #expect(try Algolia.API.router.request(for: call).target.reference == "/1/indexes/movies/clear")

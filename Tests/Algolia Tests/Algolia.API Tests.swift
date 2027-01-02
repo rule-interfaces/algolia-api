@@ -13,7 +13,7 @@ import Testing
 
 extension `Algolia.API Tests` {
     static func json(_ text: Swift.String) throws -> JSON {
-        let bytes = text.utf8.map(Byte.init(bitPattern:))
+        let bytes = [Byte](utf8: text)
         return try JSON.coder.parse(bytes.span)
     }
 
@@ -24,7 +24,7 @@ extension `Algolia.API Tests` {
     static func answering(_ status: IETF.RFC.`9110`.Status, _ body: Swift.String) -> Algolia.Path {
         Algolia.Path(
             Algolia.API(sending: { _ in
-                HTTP.Router.Response(status: status, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+                HTTP.Router.Response(status: status, headers: [], content: [Byte](utf8: body))
             })
         )
     }
@@ -57,7 +57,7 @@ extension `Algolia.API Tests` {
         let body = #"{"metrics":{"latency":{"c16-de":[{"t":1688056200000,"v":64},{"t":1688056800000,"v":59}]}}}"#
         let monitoring = Algolia.Monitoring.Path(
             Algolia.Monitoring.API(sending: { _ in
-                HTTP.Router.Response(status: .ok, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+                HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: body))
             })
         )
 

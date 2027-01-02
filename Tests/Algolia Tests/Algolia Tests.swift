@@ -39,7 +39,7 @@
             #expect(request.headers[Algolia.Application.field].map(\.text) == ["APP"])
             #expect(request.headers[Algolia.Key.field].map(\.text) == ["key"])
             #expect(request.headers[.contentType].map(\.text) == ["application/json"])
-            #expect(Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self) == #"{"query":"myQuery"}"#)
+            #expect(Swift::String(decoding: request.content ?? [], as: UTF8.self) == #"{"query":"myQuery"}"#)
         }
 
         @Test
